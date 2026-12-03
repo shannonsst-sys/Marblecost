@@ -1,50 +1,50 @@
 {
   "currency": "USD",
-  "unit": "sq.ft (slab material / overseas market reference)",
+  "unit": "m² / sq.ft (FOB Xiamen direct factory reference)",
   "disclaimer": {
-    "en": "Star ratings indicate approximate overseas market price tiers for reference only. Exact pricing varies significantly by specific slab face, block batch, thickness (2cm / 3cm), surface finish (polished / honed / leathered), and order volume. Please contact us with your required quantity and project details for an exact quote and current slab photos.",
-    "zh": "星级代表国外市场的大致价格区间，仅供参考。具体价格需根据具体板面品相、批次、厚度、表面工艺及采购数量咨询定价。"
+    "en": "Star ratings indicate approximate FOB Xiamen direct-factory price tiers for natural stone slabs (for reference only). Exact pricing depends on the specific slab face, block grade, thickness (18mm / 20mm / 30mm), surface finish, CNC fabrication, and order quantity. Contact us on WhatsApp (+86 187 0262 0038) or info@marblecost.com for live batch slab photos and an exact quote.",
+    "zh": "星级代表厦门港 FOB 源头直供的大致价格区间（仅供参考）。具体价格需根据具体板面品相、批次、厚度、工艺及采购数量咨询定价。"
   },
   "tiers": [
     {
       "stars": 1,
       "symbol": "★",
-      "label": "Essential Natural Stone",
-      "range_usd_sqft": "$40 – $65 / sq.ft",
-      "range_usd_sqm": "$430 – $700 / m²",
-      "typical_stones": "Classic Carrara, Commercial Travertine, Entry-level Beige/Grey Marble"
+      "label": "Essential Factory Direct",
+      "range_usd_sqft": "$22 – $48 / m²",
+      "range_usd_sqm": "$2.0 – $4.5 / sq.ft · FOB Xiamen",
+      "typical_stones": "Guangxi White, Classic Carrara, Nero Marquina, Galala Beige"
     },
     {
       "stars": 2,
       "symbol": "★★",
-      "label": "Designer Standard",
-      "range_usd_sqft": "$65 – $95 / sq.ft",
-      "range_usd_sqm": "$700 – $1,020 / m²",
-      "typical_stones": "Premium Carrara, Pietra Grey, Statuarietto, Popular Dolomite/Marble"
+      "label": "Designer Architectural",
+      "range_usd_sqft": "$48 – $95 / m²",
+      "range_usd_sqm": "$4.5 – $8.8 / sq.ft · FOB Xiamen",
+      "typical_stones": "Tundra Grey, Hermes Grey, Crema Marfil, Moleanos Limestone, Roman Travertine, Dark Emperador"
     },
     {
       "stars": 3,
       "symbol": "★★★",
-      "label": "Premium Architectural",
-      "range_usd_sqft": "$95 – $140 / sq.ft",
-      "range_usd_sqm": "$1,020 – $1,500 / m²",
-      "typical_stones": "Taj Mahal Quartzite, Perla Venata, Mont Blanc, Calacatta Gold, Verde Alpi"
+      "label": "Premium Select",
+      "range_usd_sqft": "$95 – $200 / m²",
+      "range_usd_sqm": "$8.8 – $18.5 / sq.ft · FOB Xiamen",
+      "typical_stones": "Calacatta White & Gold, Fendi White, Taj Mahal Quartzite, Verde Alpi, Sahara Noir, Bianco Sivec"
     },
     {
       "stars": 4,
       "symbol": "★★★★",
-      "label": "Exotic & Statement",
-      "range_usd_sqft": "$140 – $220 / sq.ft",
-      "range_usd_sqm": "$1,500 – $2,370 / m²",
-      "typical_stones": "Calacatta Viola, Patagonia Quartzite, Cristallo, Emerald/Botanic Green Quartzite"
+      "label": "Exotic Luxury Stone",
+      "range_usd_sqft": "$200 – $450 / m²",
+      "range_usd_sqm": "$18.5 – $42 / sq.ft · FOB Xiamen",
+      "typical_stones": "Calacatta Viola, Patagonia Quartzite, Platinum Diamond, Mint Emerald, Cosmic Black, Nero Portoro"
     },
     {
       "stars": 5,
       "symbol": "★★★★★",
-      "label": "Collector & Ultra-Luxury",
-      "range_usd_sqft": "$220+ / sq.ft",
-      "range_usd_sqm": "$2,370+ / m²",
-      "typical_stones": "Backlit Cristallo Traslux, Rare Blue/Gold Luxury Quartzite, Gem/Agate Luxury Slabs"
+      "label": "Collector & Backlit Gem",
+      "range_usd_sqft": "$450+ / m²",
+      "range_usd_sqm": "$42+ / sq.ft · FOB Xiamen",
+      "typical_stones": "Backlit Cristallo White, Amazonite Green, Azul Macaubas, Tiffany Blue, Rose Quartz & Fluorite Gems"
     }
   ]
 }

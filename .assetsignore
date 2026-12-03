@@ -1,6 +1,7 @@
 .git
 .gitignore
 .assetsignore
+.env
 wrangler.jsonc
 BLOG_PUBLISHING_GUIDE.md
 raw_stones
