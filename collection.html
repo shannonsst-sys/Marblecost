@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natural Stone Collection (150+ Slabs) | Marble Cost — Shuitou Direct</title>
+  <meta name="description" content="Browse 150+ natural marble, Brazilian quartzite, luxury stone, architectural limestone, travertine, and backlit onyx slabs direct from Shuitou with FOB Xiamen star price tiers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="collection">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Marble Cost</span>
+        <span class="brand-sub">Shuitou · Architectural Natural Stone</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="collection.html" class="active">Stone Collection</a>
+        <a href="projects.html">Projects &amp; Fabrication</a>
+        <a href="blog.html">Stone Journal</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn-gold">Request Quote</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="hero-eyebrow">100% Natural Quarried Stone · Zero Artificial Quartz</div>
+      <h1>Natural Stone Collection</h1>
+      <p>Filter 150+ active Shuitou varieties by stone family, FOB Xiamen price tier (★–★★★★★), backlit translucency, or bookmatch capability. Click any stone for its dedicated architectural specification page.</p>
+    </div>
+  </section>
+
+  <!-- FOB Star Price Guide -->
+  <section class="pricing-section">
+    <div class="section" style="padding-top:42px; padding-bottom:42px;">
+      <div class="section-header" style="margin-bottom:20px;">
+        <div>
+          <div class="section-eyebrow">Direct Factory FOB Xiamen Reference</div>
+          <h2 class="section-title" style="font-size:30px;">Star Price Tier Guide (★ – ★★★★★)</h2>
+        </div>
+        <div style="font-size: 13px; color: var(--text-secondary);">Click any star tier to filter below</div>
+      </div>
+      <div class="pricing-grid" id="pricing-grid"></div>
+      <div class="pricing-disclaimer">
+        <div>✦</div>
+        <div>
+          <strong>Custom Quote Notice:</strong> Star ratings indicate approximate FOB Xiamen factory-direct slab price tiers for reference only. Exact pricing depends on the specific slab face, block grade, thickness (18mm / 20mm / 30mm), finish, CNC fabrication, and order volume.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Catalog -->
+  <section class="section">
+    <div class="controls-panel">
+      <div class="category-tabs" id="category-tabs"></div>
+      <div class="filter-row">
+        <input type="text" id="search-input" class="search-input" placeholder="Search by stone name, origin, color, or SKU (e.g. Taj Mahal, Viola, Italy, Limestone)..." />
+        <select id="star-filter" class="select-filter">
+          <option value="all">All Price Tiers (★ – ★★★★★)</option>
+          <option value="1">★ Essential ($22–$48/m² FOB)</option>
+          <option value="2">★★ Designer ($48–$95/m² FOB)</option>
+          <option value="3">★★★ Premium ($95–$200/m² FOB)</option>
+          <option value="4">★★★★ Exotic ($200–$450/m² FOB)</option>
+          <option value="5">★★★★★ Ultra-Luxury ($450+/m² FOB)</option>
+        </select>
+        <button type="button" class="toggle-chip" id="toggle-rendered">✦ HD Slab + Render</button>
+        <button type="button" class="toggle-chip" id="toggle-backlit">☀ Backlit Capable</button>
+        <button type="button" class="toggle-chip" id="toggle-bookmatch">❖ Bookmatch</button>
+      </div>
+    </div>
+
+    <div class="results-meta">
+      <div id="results-count">Loading collection...</div>
+      <div>Wholesale Slabs &amp; CNC Cut-to-Size Available</div>
+    </div>
+
+    <div class="catalog-grid" id="catalog-grid"></div>
+
+    <div class="load-more-wrap">
+      <button type="button" id="load-more-btn" class="btn-gold" style="display:none;">Load More Stones</button>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="margin-top:0;">
+      <div>&copy; <span id="year"></span> Marble Cost · Shuitou Town, Quanzhou, Fujian, China · info@marblecost.com · +86 187 0262 0038</div>
+      <div><a href="contact.html" style="color:var(--gold); text-decoration:none;">Request Custom Project Quote →</a></div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8618702620038" target="_blank"><span>✦</span> WhatsApp +86 187 0262 0038</a>
+  <script src="app.js"></script>
+</body>
+</html>

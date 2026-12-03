@@ -1,4 +1,4 @@
-// Marble Cost — Static Frontend App (Zero-build Cloudflare Pages ready)
+// Marble Cost — Multi-Page Architectural Stone App (Zero-build Cloudflare Pages / Workers ready)
 const CONTACT_CONFIG = {
   email: 'info@marblecost.com',
   whatsappNumber: '8618702620038'
@@ -11,6 +11,7 @@ let pricingData = null;
 let filteredProducts = [];
 let visibleCount = PAGE_SIZE;
 let currentStone = null;
+let allBlogPosts = [];
 
 const state = {
   category: 'All',
@@ -56,46 +57,146 @@ function resolveImagePath(path) {
   return path;
 }
 
+function buildStoneCardHTML(p) {
+  const isReady = p.image_status === 'ready';
+  const mediaHtml = isReady
+    ? `<img src="${resolveImagePath(p.slab_image)}" alt="${p.name} natural stone slab" loading="lazy" />`
+    : `<div class="swatch-placeholder" style="background:${getSwatchGradient(p.color_family, p.category)};">
+         <span class="swatch-tag">Live Slab Photos Upon Inquiry</span>
+       </div>`;
+
+  const rightBadge = p.backlit_capable
+    ? `<span class="feature-badge">Backlit</span>`
+    : (isReady ? `<span class="feature-badge">HD Slab + Render</span>` : '');
+
+  return `
+    <a class="stone-card" href="stone.html?slug=${encodeURIComponent(p.slug)}" style="text-decoration:none; color:inherit;">
+      <div class="card-media">
+        <div class="badge-row">
+          <span class="cat-badge">${p.category}</span>
+          ${rightBadge}
+        </div>
+        ${mediaHtml}
+      </div>
+      <div class="card-body">
+        <div class="card-top">
+          <span class="sku-code">${p.sku} · ${p.origin}</span>
+          <span class="star-rating" title="FOB Xiamen Price Tier">${p.price_symbol}</span>
+        </div>
+        <h3 class="stone-name">${p.name}</h3>
+        <div class="stone-meta">${p.color_family} · ${p.vein_style}</div>
+        <div class="card-footer">
+          <span style="color:var(--text-muted);">18 / 20 / 30mm</span>
+          <span class="card-cta">View Details →</span>
+        </div>
+      </div>
+    </a>
+  `;
+}
+
+function buildProjectCardHTML(pr) {
+  return `
+    <article class="project-card">
+      <div class="project-img-wrap">
+        <img src="${pr.image}" alt="${pr.title}" loading="lazy" />
+      </div>
+      <div class="project-body">
+        <div class="project-loc">${pr.location} · ${pr.area_sqm}</div>
+        <h3>${pr.title}</h3>
+        <p>${pr.summary}</p>
+        <div class="project-specs">
+          <span>${pr.stones_used.join(', ')}</span>
+          <strong style="color:var(--gold-dark);">${pr.finish}</strong>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+function buildJournalCardHTML(post) {
+  return `
+    <a class="journal-card" href="${post.url}">
+      <img class="journal-cover" src="${post.cover}" alt="${post.title}" loading="lazy" />
+      <div class="journal-body">
+        <div class="journal-meta">${post.category} · ${post.date} · ${post.read_time}</div>
+        <h3>${post.title}</h3>
+        <p>${post.excerpt}</p>
+        <div style="margin-top:auto; font-size:12px; font-weight:600; color:var(--gold-dark);">Read Article →</div>
+      </div>
+    </a>
+  `;
+}
+
 async function init() {
-  document.getElementById('year').textContent = new Date().getFullYear();
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  try {
-    const [prodRes, priceRes, projRes, blogRes] = await Promise.all([
-      fetch('data/products.json'),
-      fetch('data/pricing_tiers.json'),
-      fetch('data/projects.json'),
-      fetch('data/blog.json')
-    ]);
-    allProducts = await prodRes.json();
-    pricingData = await priceRes.json();
-    const projects = await projRes.json();
-    const posts = await blogRes.json();
+  const page = document.body.getAttribute('data-page') || 'home';
 
-    // Sort featured AI-rendered stones first so visitors immediately see the flagship visuals
-    allProducts.sort((a, b) => {
-      const aReady = a.image_status === 'ready' ? 1 : 0;
-      const bReady = b.image_status === 'ready' ? 1 : 0;
-      if (bReady !== aReady) return bReady - aReady;
-      return b.price_stars - a.price_stars;
-    });
+  if (page === 'home') await initHomePage();
+  else if (page === 'collection') await initCollectionPage();
+  else if (page === 'stone') await initStoneDetailPage();
+  else if (page === 'projects') await initProjectsPage();
+  else if (page === 'blog') await initBlogPage();
+  else if (page === 'contact') initContactPage();
+}
 
-    document.getElementById('stat-total').textContent = `${allProducts.length}+`;
-    renderPricingTiers();
-    renderCategoryTabs();
-    renderProjects(projects);
-    renderJournal(posts);
-    bindEvents();
-    applyFilters();
-  } catch (err) {
-    document.getElementById('catalog-grid').innerHTML =
-      `<p style="color:#a33;">Failed to load stone catalog. If opening locally, please serve over HTTP (or deploy to Cloudflare Pages).</p>`;
-    console.error(err);
+async function initHomePage() {
+  const [prodRes, projRes, blogRes] = await Promise.all([
+    fetch('data/products.json'),
+    fetch('data/projects.json'),
+    fetch('data/blog.json')
+  ]);
+  const products = await prodRes.json();
+  const projects = await projRes.json();
+  const posts = await blogRes.json();
+
+  // Show top 6 flagship slabs (ready renders first)
+  products.sort((a, b) => (b.image_status === 'ready' ? 1 : 0) - (a.image_status === 'ready' ? 1 : 0));
+  const featured = products.slice(0, 6);
+  const fGrid = document.getElementById('home-featured-grid');
+  if (fGrid) fGrid.innerHTML = featured.map(buildStoneCardHTML).join('');
+
+  const pGrid = document.getElementById('home-projects-grid');
+  if (pGrid) pGrid.innerHTML = projects.slice(0, 3).map(buildProjectCardHTML).join('');
+
+  const jGrid = document.getElementById('home-journal-grid');
+  if (jGrid) jGrid.innerHTML = posts.slice(0, 3).map(buildJournalCardHTML).join('');
+}
+
+async function initCollectionPage() {
+  const [prodRes, priceRes] = await Promise.all([
+    fetch('data/products.json'),
+    fetch('data/pricing_tiers.json')
+  ]);
+  allProducts = await prodRes.json();
+  pricingData = await priceRes.json();
+
+  allProducts.sort((a, b) => {
+    const aReady = a.image_status === 'ready' ? 1 : 0;
+    const bReady = b.image_status === 'ready' ? 1 : 0;
+    if (bReady !== aReady) return bReady - aReady;
+    return b.price_stars - a.price_stars;
+  });
+
+  // Read URL query params (?cat=...&stars=...)
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('cat')) state.category = params.get('cat');
+  if (params.get('stars')) {
+    state.stars = params.get('stars');
+    const sf = document.getElementById('star-filter');
+    if (sf) sf.value = state.stars;
   }
+
+  renderPricingTiers();
+  renderCategoryTabs();
+  bindCollectionEvents();
+  applyFilters();
 }
 
 function renderPricingTiers() {
   const grid = document.getElementById('pricing-grid');
-  if (!pricingData) return;
+  if (!grid || !pricingData) return;
 
   grid.innerHTML = pricingData.tiers.map(t => `
     <div class="tier-card" data-stars="${t.stars}">
@@ -109,23 +210,22 @@ function renderPricingTiers() {
 
   grid.querySelectorAll('.tier-card').forEach(card => {
     card.addEventListener('click', () => {
-      const s = card.getAttribute('data-stars');
-      state.stars = s;
-      document.getElementById('star-filter').value = s;
+      state.stars = card.getAttribute('data-stars');
+      document.getElementById('star-filter').value = state.stars;
+      visibleCount = PAGE_SIZE;
       applyFilters();
-      document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('catalog-grid').scrollIntoView({ behavior: 'smooth' });
     });
   });
 }
 
 function renderCategoryTabs() {
   const counts = { All: allProducts.length };
-  allProducts.forEach(p => {
-    counts[p.category] = (counts[p.category] || 0) + 1;
-  });
-
+  allProducts.forEach(p => { counts[p.category] = (counts[p.category] || 0) + 1; });
   const order = ['All', 'Luxury Stone', 'Natural Quartzite', 'Marble', 'Limestone & Travertine', 'Onyx & Backlit'];
   const container = document.getElementById('category-tabs');
+  if (!container) return;
+
   container.innerHTML = order
     .filter(cat => counts[cat])
     .map(cat => `
@@ -145,14 +245,14 @@ function renderCategoryTabs() {
   });
 }
 
-function bindEvents() {
-  document.getElementById('search-input').addEventListener('input', e => {
+function bindCollectionEvents() {
+  document.getElementById('search-input')?.addEventListener('input', e => {
     state.search = e.target.value.trim().toLowerCase();
     visibleCount = PAGE_SIZE;
     applyFilters();
   });
 
-  document.getElementById('star-filter').addEventListener('change', e => {
+  document.getElementById('star-filter')?.addEventListener('change', e => {
     state.stars = e.target.value;
     visibleCount = PAGE_SIZE;
     applyFilters();
@@ -160,6 +260,7 @@ function bindEvents() {
 
   const toggleBind = (id, key) => {
     const el = document.getElementById(id);
+    if (!el) return;
     el.addEventListener('click', () => {
       state[key] = !state[key];
       el.classList.toggle('active', state[key]);
@@ -171,22 +272,10 @@ function bindEvents() {
   toggleBind('toggle-backlit', 'onlyBacklit');
   toggleBind('toggle-bookmatch', 'onlyBookmatch');
 
-  document.getElementById('load-more-btn').addEventListener('click', () => {
+  document.getElementById('load-more-btn')?.addEventListener('click', () => {
     visibleCount += PAGE_SIZE;
     renderCatalog();
   });
-
-  document.getElementById('modal-close').addEventListener('click', closeModal);
-  document.getElementById('stone-modal').addEventListener('click', e => {
-    if (e.target.id === 'stone-modal') closeModal();
-  });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeModal();
-  });
-
-  document.getElementById('btn-whatsapp-inq').addEventListener('click', () => sendInquiry('whatsapp'));
-  document.getElementById('btn-email-inq').addEventListener('click', () => sendInquiry('email'));
-  document.getElementById('btn-copy-inq').addEventListener('click', () => sendInquiry('copy'));
 }
 
 function applyFilters() {
@@ -203,66 +292,23 @@ function applyFilters() {
     return true;
   });
 
-  document.getElementById('results-count').textContent =
-    `Showing ${Math.min(visibleCount, filteredProducts.length)} of ${filteredProducts.length} natural stone varieties`;
+  const rc = document.getElementById('results-count');
+  if (rc) rc.textContent = `Showing ${Math.min(visibleCount, filteredProducts.length)} of ${filteredProducts.length} natural stone varieties`;
   renderCatalog();
 }
 
 function renderCatalog() {
   const grid = document.getElementById('catalog-grid');
+  if (!grid) return;
   const slice = filteredProducts.slice(0, visibleCount);
 
   if (slice.length === 0) {
-    grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:48px; color:var(--text-secondary);">No stones match your current filters. Try clearing the search or star tier filter.</div>`;
+    grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:48px; color:var(--text-secondary);">No stones match your current filters.</div>`;
     document.getElementById('load-more-btn').style.display = 'none';
     return;
   }
 
-  grid.innerHTML = slice.map(p => {
-    const isReady = p.image_status === 'ready';
-    const mediaHtml = isReady
-      ? `<img src="${resolveImagePath(p.slab_image)}" alt="${p.name} natural stone slab" loading="lazy" />`
-      : `<div class="swatch-placeholder" style="background:${getSwatchGradient(p.color_family, p.category)};">
-           <span class="swatch-tag">Live Slab Photos Upon Inquiry</span>
-         </div>`;
-
-    const rightBadge = p.backlit_capable
-      ? `<span class="feature-badge">Backlit</span>`
-      : (isReady ? `<span class="feature-badge">HD Slab + Render</span>` : '');
-
-    return `
-      <article class="stone-card" data-sku="${p.sku}">
-        <div class="card-media">
-          <div class="badge-row">
-            <span class="cat-badge">${p.category}</span>
-            ${rightBadge}
-          </div>
-          ${mediaHtml}
-        </div>
-        <div class="card-body">
-          <div class="card-top">
-            <span class="sku-code">${p.sku} · ${p.origin}</span>
-            <span class="star-rating" title="Overseas Price Tier">${p.price_symbol}</span>
-          </div>
-          <h3 class="stone-name">${p.name}</h3>
-          <div class="stone-meta">${p.color_family} · ${p.vein_style}</div>
-          <div class="card-footer">
-            <span style="color:var(--text-muted);">18 / 20 / 30mm</span>
-            <span class="card-cta">View &amp; Inquire →</span>
-          </div>
-        </div>
-      </article>
-    `;
-  }).join('');
-
-  grid.querySelectorAll('.stone-card').forEach(card => {
-    card.addEventListener('click', () => {
-      const sku = card.getAttribute('data-sku');
-      const stone = allProducts.find(x => x.sku === sku);
-      if (stone) openModal(stone);
-    });
-  });
-
+  grid.innerHTML = slice.map(buildStoneCardHTML).join('');
   const loadBtn = document.getElementById('load-more-btn');
   if (visibleCount < filteredProducts.length) {
     loadBtn.style.display = 'inline-flex';
@@ -272,112 +318,93 @@ function renderCatalog() {
   }
 }
 
-function openModal(stone) {
-  currentStone = stone;
-  const tier = pricingData?.tiers?.find(t => t.stars === stone.price_stars);
+async function initStoneDetailPage() {
+  const [prodRes, priceRes] = await Promise.all([
+    fetch('data/products.json'),
+    fetch('data/pricing_tiers.json')
+  ]);
+  allProducts = await prodRes.json();
+  pricingData = await priceRes.json();
 
-  document.getElementById('m-sku').textContent = stone.sku;
-  document.getElementById('m-cat').textContent = stone.category;
-  document.getElementById('m-name').textContent = stone.name;
-  document.getElementById('m-stars').textContent = stone.price_symbol;
-  document.getElementById('m-range').textContent = tier ? `${tier.range_usd_sqft} (${tier.label})` : '';
+  const params = new URLSearchParams(window.location.search);
+  const slug = params.get('slug');
+  const sku = params.get('sku');
+  currentStone = allProducts.find(p => (slug && p.slug === slug) || (sku && p.sku === sku)) || allProducts[0];
 
-  document.getElementById('m-specs').innerHTML = `
-    <div class="spec-item"><span>Origin</span>${stone.origin}</div>
-    <div class="spec-item"><span>Color Palette</span>${stone.color_family}</div>
-    <div class="spec-item"><span>Vein Movement</span>${stone.vein_style}</div>
-    <div class="spec-item"><span>Finishes</span>${(stone.recommended_finishes || []).join(', ')}</div>
-    <div class="spec-item"><span>Bookmatch</span>${stone.bookmatch_available ? 'Available (Mirror Match)' : 'Standard Sequential'}</div>
-    <div class="spec-item"><span>Backlit Capable</span>${stone.backlit_capable ? 'Yes (Translucent)' : 'No'}</div>
+  document.title = `${currentStone.name} (${currentStone.sku}) — FOB Quote & Specs | Marble Cost`;
+  document.getElementById('bc-name').textContent = currentStone.name;
+  document.getElementById('d-sku').textContent = `${currentStone.sku} · ${currentStone.origin}`;
+  document.getElementById('d-cat').textContent = currentStone.category;
+  document.getElementById('d-name').textContent = currentStone.name;
+  document.getElementById('d-stars').textContent = currentStone.price_symbol;
+
+  const tier = pricingData.tiers.find(t => t.stars === currentStone.price_stars);
+  if (tier) {
+    document.getElementById('d-range').textContent = tier.range_usd_sqft;
+    document.getElementById('d-range-sub').textContent = `${tier.range_usd_sqm} · ${tier.label}`;
+  }
+
+  document.getElementById('d-specs').innerHTML = `
+    <div class="spec-item"><span>Origin</span>${currentStone.origin}</div>
+    <div class="spec-item"><span>Color Palette</span>${currentStone.color_family}</div>
+    <div class="spec-item"><span>Vein Movement</span>${currentStone.vein_style}</div>
+    <div class="spec-item"><span>Finishes</span>${(currentStone.recommended_finishes || []).join(', ')}</div>
+    <div class="spec-item"><span>Bookmatch</span>${currentStone.bookmatch_available ? 'Available (Mirror Match)' : 'Standard Sequential'}</div>
+    <div class="spec-item"><span>Backlit Capable</span>${currentStone.backlit_capable ? 'Yes (Translucent)' : 'No'}</div>
+    <div class="spec-item" style="grid-column:1/-1;"><span>Recommended Applications</span>${(currentStone.applications || []).join(' · ')}</div>
   `;
 
-  const mediaBox = document.getElementById('modal-media-container');
-  const switcher = document.getElementById('modal-view-switcher');
-
-  if (stone.image_status === 'ready') {
-    const views = [{ label: 'Studio Slab View', src: resolveImagePath(stone.slab_image) }];
-    (stone.scene_images || []).forEach((s, idx) => {
+  const mainBox = document.getElementById('detail-gallery-main');
+  const thumbsBox = document.getElementById('detail-thumbs');
+  if (currentStone.image_status === 'ready') {
+    const views = [{ label: 'Studio Slab View', src: resolveImagePath(currentStone.slab_image) }];
+    (currentStone.scene_images || []).forEach((s, idx) => {
       views.push({ label: `Interior Application ${idx + 1}`, src: resolveImagePath(s) });
     });
-
-    const showView = (index) => {
-      mediaBox.innerHTML = `<img class="modal-main-img" src="${views[index].src}" alt="${stone.name}" />`;
-      switcher.querySelectorAll('.view-btn').forEach((b, i) => b.classList.toggle('active', i === index));
+    const showView = (i) => {
+      mainBox.innerHTML = `<img src="${views[i].src}" alt="${currentStone.name}" />`;
+      thumbsBox.querySelectorAll('.detail-thumb-btn').forEach((b, idx) => b.classList.toggle('active', idx === i));
     };
-
-    switcher.innerHTML = views.map((v, i) => `<button type="button" class="view-btn ${i === 0 ? 'active' : ''}" data-idx="${i}">${v.label}</button>`).join('');
-    switcher.querySelectorAll('.view-btn').forEach(btn => {
-      btn.addEventListener('click', () => showView(Number(btn.getAttribute('data-idx'))));
+    thumbsBox.innerHTML = views.map((v, i) => `<button type="button" class="detail-thumb-btn ${i === 0 ? 'active' : ''}" data-i="${i}">${v.label}</button>`).join('');
+    thumbsBox.querySelectorAll('.detail-thumb-btn').forEach(btn => {
+      btn.addEventListener('click', () => showView(Number(btn.getAttribute('data-i'))));
     });
     showView(0);
   } else {
-    mediaBox.innerHTML = `
-      <div class="swatch-placeholder" style="aspect-ratio:16/10; background:${getSwatchGradient(stone.color_family, stone.category)};">
-        <span class="swatch-tag">HD Studio Slab &amp; Interior Render In Production — Request Live Batch Photos Below</span>
+    mainBox.innerHTML = `
+      <div class="swatch-placeholder" style="height:100%; background:${getSwatchGradient(currentStone.color_family, currentStone.category)};">
+        <span class="swatch-tag">HD Studio Slab &amp; Interior Render In Production — Request Live Shuitou Batch Photos</span>
       </div>`;
-    switcher.innerHTML = `<span style="color:rgba(255,255,255,0.65); font-size:12px;">Live quarry slab photos &amp; videos available immediately on request</span>`;
+    thumbsBox.innerHTML = `<span style="font-size:13px; color:var(--text-secondary);">Live sequential slab photos &amp; videos sent immediately via WhatsApp or Email.</span>`;
   }
 
-  document.getElementById('stone-modal').classList.add('open');
-  document.body.style.overflow = 'hidden';
+  document.getElementById('btn-whatsapp-inq')?.addEventListener('click', () => sendStoneInquiry('whatsapp'));
+  document.getElementById('btn-email-inq')?.addEventListener('click', () => sendStoneInquiry('email'));
+  document.getElementById('btn-copy-inq')?.addEventListener('click', () => sendStoneInquiry('copy'));
+
+  // Related stones
+  const related = allProducts
+    .filter(p => p.category === currentStone.category && p.sku !== currentStone.sku)
+    .sort((a, b) => (b.image_status === 'ready' ? 1 : 0) - (a.image_status === 'ready' ? 1 : 0))
+    .slice(0, 4);
+  const rGrid = document.getElementById('related-grid');
+  if (rGrid) rGrid.innerHTML = related.map(buildStoneCardHTML).join('');
 }
 
-function closeModal() {
-  document.getElementById('stone-modal').classList.remove('open');
-  document.body.style.overflow = '';
-}
-
-function renderProjects(projects) {
-  const grid = document.getElementById('projects-grid');
-  if (!grid || !projects) return;
-  grid.innerHTML = projects.map(pr => `
-    <article class="project-card">
-      <div class="project-img-wrap">
-        <img src="${pr.image}" alt="${pr.title}" loading="lazy" />
-      </div>
-      <div class="project-body">
-        <div class="project-loc">${pr.location} · ${pr.area_sqm}</div>
-        <h3>${pr.title}</h3>
-        <p>${pr.summary}</p>
-        <div class="project-specs">
-          <span>${pr.stones_used.join(', ')}</span>
-          <strong style="color:var(--gold-dark);">${pr.finish}</strong>
-        </div>
-      </div>
-    </article>
-  `).join('');
-}
-
-function renderJournal(posts) {
-  const grid = document.getElementById('journal-grid');
-  if (!grid || !posts) return;
-  grid.innerHTML = posts.map(post => `
-    <a class="journal-card" href="${post.url}">
-      <img class="journal-cover" src="${post.cover}" alt="${post.title}" loading="lazy" />
-      <div class="journal-body">
-        <div class="journal-meta">${post.category} · ${post.date} · ${post.read_time}</div>
-        <h3>${post.title}</h3>
-        <p>${post.excerpt}</p>
-        <div style="margin-top:auto; font-size:12px; font-weight:600; color:var(--gold-dark);">Read Article →</div>
-      </div>
-    </a>
-  `).join('');
-}
-
-function sendInquiry(channel) {
+function sendStoneInquiry(channel) {
   if (!currentStone) return;
   const orderType = document.getElementById('inq-order-type')?.value || 'Wholesale Full Slabs';
-  const thickness = document.getElementById('inq-thickness').value;
-  const finish = document.getElementById('inq-finish').value;
-  const qty = document.getElementById('inq-qty').value || 'To be confirmed';
-  const dest = document.getElementById('inq-dest').value || 'Not specified';
+  const thickness = document.getElementById('inq-thickness')?.value || '20mm';
+  const finish = document.getElementById('inq-finish')?.value || 'Polished';
+  const qty = document.getElementById('inq-qty')?.value || 'To be confirmed';
+  const dest = document.getElementById('inq-dest')?.value || 'Not specified';
 
-  const msg = `Hello Marble Cost (Shuitou),\nI would like to request live slab photos and an exact quote:\n- Stone: ${currentStone.name} (${currentStone.sku})\n- Category: ${currentStone.category} (${currentStone.price_symbol})\n- Service: ${orderType}\n- Thickness: ${thickness}\n- Finish: ${finish}\n- Estimated Quantity: ${qty}\n- Destination: ${dest}`;
+  const msg = `Hello Marble Cost (Shuitou),\nI would like to request live slab photos and an exact FOB/CIF quote:\n- Stone: ${currentStone.name} (${currentStone.sku})\n- Category: ${currentStone.category} (${currentStone.price_symbol})\n- Service: ${orderType}\n- Thickness: ${thickness}\n- Finish: ${finish}\n- Estimated Quantity: ${qty}\n- Destination: ${dest}`;
 
   if (channel === 'whatsapp') {
     window.open(`https://wa.me/${CONTACT_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
   } else if (channel === 'email') {
-    const subj = `Slab Quote Inquiry: ${currentStone.name} (${currentStone.sku})`;
+    const subj = `Quote Inquiry: ${currentStone.name} (${currentStone.sku})`;
     window.location.href = `mailto:${CONTACT_CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(msg)}`;
   } else {
     navigator.clipboard.writeText(msg).then(() => {
@@ -386,6 +413,54 @@ function sendInquiry(channel) {
       setTimeout(() => { btn.textContent = 'Copy Inquiry'; }, 1800);
     });
   }
+}
+
+async function initProjectsPage() {
+  const res = await fetch('data/projects.json');
+  const projects = await res.json();
+  const grid = document.getElementById('projects-grid');
+  if (grid) grid.innerHTML = projects.map(buildProjectCardHTML).join('');
+}
+
+async function initBlogPage() {
+  const res = await fetch('data/blog.json');
+  allBlogPosts = await res.json();
+  const render = (cat) => {
+    const list = cat === 'All' ? allBlogPosts : allBlogPosts.filter(p => p.category === cat);
+    document.getElementById('journal-grid').innerHTML = list.map(buildJournalCardHTML).join('');
+  };
+  render('All');
+  document.querySelectorAll('#blog-filter-tabs .tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#blog-filter-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      render(btn.getAttribute('data-bcat'));
+    });
+  });
+}
+
+function initContactPage() {
+  const buildMsg = () => {
+    const service = document.getElementById('c-service').value;
+    const stones = document.getElementById('c-stones').value || 'Not specified';
+    const qty = document.getElementById('c-qty').value || 'To be confirmed';
+    const port = document.getElementById('c-port').value || 'Not specified';
+    const notes = document.getElementById('c-notes').value || 'None';
+    return `Hello Marble Cost (Shuitou),\nI would like to request a factory quote:\n- Inquiry Type: ${service}\n- Stone(s): ${stones}\n- Quantity: ${qty}\n- Destination: ${port}\n- Notes: ${notes}`;
+  };
+  document.getElementById('c-send-wa')?.addEventListener('click', () => {
+    window.open(`https://wa.me/${CONTACT_CONFIG.whatsappNumber}?text=${encodeURIComponent(buildMsg())}`, '_blank');
+  });
+  document.getElementById('c-send-email')?.addEventListener('click', () => {
+    window.location.href = `mailto:${CONTACT_CONFIG.email}?subject=${encodeURIComponent('Marble Cost Factory Quote Request')}&body=${encodeURIComponent(buildMsg())}`;
+  });
+  document.getElementById('c-copy')?.addEventListener('click', () => {
+    navigator.clipboard.writeText(buildMsg()).then(() => {
+      const btn = document.getElementById('c-copy');
+      btn.textContent = '✓ Copied!';
+      setTimeout(() => { btn.textContent = 'Copy Message'; }, 1800);
+    });
+  });
 }
 
 init();

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natural Stone Specification &amp; Quote | Marble Cost</title>
+  <meta name="description" content="Detailed natural stone slab specifications, FOB Xiamen price tier, finishes, bookmatch & backlit options, and direct factory quote from Marble Cost in Shuitou." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="stone">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Marble Cost</span>
+        <span class="brand-sub">Shuitou · Architectural Natural Stone</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="collection.html" class="active">Stone Collection</a>
+        <a href="projects.html">Projects &amp; Fabrication</a>
+        <a href="blog.html">Stone Journal</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn-gold">Request Quote</a>
+    </div>
+  </header>
+
+  <main class="stone-detail-wrap">
+    <div class="breadcrumb" id="stone-breadcrumb">
+      <a href="index.html">Home</a> <span>/</span>
+      <a href="collection.html">Stone Collection</a> <span>/</span>
+      <span id="bc-name">Loading...</span>
+    </div>
+
+    <div class="stone-detail-grid">
+      <div>
+        <div class="detail-gallery-main" id="detail-gallery-main"></div>
+        <div class="detail-thumbs" id="detail-thumbs"></div>
+      </div>
+
+      <div class="detail-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <span class="sku-code" id="d-sku"></span>
+          <span class="cat-badge" id="d-cat" style="position:static;"></span>
+        </div>
+        <h1 class="modal-title" id="d-name" style="font-size:38px; margin-bottom:14px;">Loading...</h1>
+
+        <div class="modal-price-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <span class="star-rating" id="d-stars" style="font-size:18px;"></span>
+            <strong id="d-range" style="font-size:16px;"></strong>
+          </div>
+          <div id="d-range-sub" style="font-size:12px; color:var(--text-secondary); margin-bottom:6px;"></div>
+          <div style="font-size:11.5px; color:var(--text-muted); line-height:1.5;">
+            FOB Xiamen reference tier only. Exact pricing varies by specific slab face, block grade, thickness, custom CNC fabrication &amp; order quantity.
+          </div>
+        </div>
+
+        <div class="spec-list" id="d-specs"></div>
+
+        <div class="inquiry-box">
+          <div style="font-size:12px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:12px;">
+            Request Live Slab Photos &amp; Factory Quote
+          </div>
+          <div class="inquiry-grid">
+            <select id="inq-order-type">
+              <option value="Wholesale Full Slabs">Order: Wholesale Full Slabs</option>
+              <option value="Custom Cut-to-Size / CNC">Order: Custom Cut-to-Size / CNC</option>
+              <option value="Turnkey Villa / Hotel Project">Order: Villa / Hotel Project</option>
+            </select>
+            <select id="inq-thickness">
+              <option value="20mm (3/4 inch)">Thickness: 20mm (3/4")</option>
+              <option value="30mm (1-1/4 inch)">Thickness: 30mm (1-1/4")</option>
+              <option value="18mm">Thickness: 18mm</option>
+            </select>
+            <select id="inq-finish">
+              <option value="Polished">Finish: Polished</option>
+              <option value="Honed (Matte)">Finish: Honed (Matte)</option>
+              <option value="Leathered">Finish: Leathered</option>
+            </select>
+            <input type="text" id="inq-qty" placeholder="Est. Quantity (e.g. 120 m² / 1 container)" />
+          </div>
+          <div style="margin-bottom:14px;">
+            <input type="text" id="inq-dest" style="width:100%; padding:10px 12px; border:1px solid var(--border-light); border-radius:4px; font-size:13px;" placeholder="Destination Port / City (e.g. Los Angeles, Dubai, Sydney)" />
+          </div>
+          <div class="inquiry-actions">
+            <button type="button" class="btn-gold" id="btn-whatsapp-inq">WhatsApp Quote</button>
+            <button type="button" class="btn-gold" id="btn-email-inq" style="background:#181715; color:#fff;">Email info@marblecost.com</button>
+            <button type="button" class="toggle-chip" id="btn-copy-inq">Copy Inquiry</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Stones -->
+    <div style="margin-top:72px;">
+      <div class="section-header">
+        <div>
+          <div class="section-eyebrow">Similar Natural Stones</div>
+          <h2 class="section-title" style="font-size:32px;">Explore Related Varieties</h2>
+        </div>
+        <a href="collection.html" style="color:var(--gold-dark); font-size:13px; font-weight:600; text-decoration:none;">View Full Collection →</a>
+      </div>
+      <div class="catalog-grid" id="related-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="margin-top:0;">
+      <div>&copy; <span id="year"></span> Marble Cost · Shuitou Town, Quanzhou, Fujian, China · info@marblecost.com · +86 187 0262 0038</div>
+      <div><a href="collection.html" style="color:var(--gold); text-decoration:none;">← Back to Stone Collection</a></div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/8618702620038" target="_blank"><span>✦</span> WhatsApp +86 187 0262 0038</a>
+  <script src="app.js"></script>
+</body>
+</html>
