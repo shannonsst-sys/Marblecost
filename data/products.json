@@ -1568,12 +1568,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/amethyst-mist-luxury.png",
+        "slab_image":  "/images/slabs/amethyst-mist-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/amethyst-mist-luxury-kitchen.png",
-                             "/images/scenes/amethyst-mist-luxury-wall.png"
+                             "/images/scenes/amethyst-mist-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-017",
@@ -1604,12 +1603,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/rainbow-impression-quartzite.png",
+        "slab_image":  "/images/slabs/rainbow-impression-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/rainbow-impression-quartzite-kitchen.png",
-                             "/images/scenes/rainbow-impression-quartzite-wall.png"
+                             "/images/scenes/rainbow-impression-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-030",
@@ -1640,12 +1638,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/danxia-multi-color-luxury.png",
+        "slab_image":  "/images/slabs/danxia-multi-color-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/danxia-multi-color-luxury-kitchen.png",
-                             "/images/scenes/danxia-multi-color-luxury-wall.png"
+                             "/images/scenes/danxia-multi-color-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-031",
@@ -1676,12 +1673,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/emerald-pool-gold-sand.png",
+        "slab_image":  "/images/slabs/emerald-pool-gold-sand.jpg",
         "scene_images":  [
-                             "/images/scenes/emerald-pool-gold-sand-kitchen.png",
-                             "/images/scenes/emerald-pool-gold-sand-wall.png"
+                             "/images/scenes/emerald-pool-gold-sand-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-032",
@@ -1712,12 +1708,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/black-gold-rose-luxury.png",
+        "slab_image":  "/images/slabs/black-gold-rose-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/black-gold-rose-luxury-kitchen.png",
-                             "/images/scenes/black-gold-rose-luxury-wall.png"
+                             "/images/scenes/black-gold-rose-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-033",
@@ -1748,12 +1743,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/mirror-of-the-sky-luxury.png",
+        "slab_image":  "/images/slabs/mirror-of-the-sky-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/mirror-of-the-sky-luxury-kitchen.png",
-                             "/images/scenes/mirror-of-the-sky-luxury-wall.png"
+                             "/images/scenes/mirror-of-the-sky-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-034",
@@ -1784,12 +1778,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/cloud-sandbar-luxury.png",
+        "slab_image":  "/images/slabs/cloud-sandbar-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/cloud-sandbar-luxury-kitchen.png",
-                             "/images/scenes/cloud-sandbar-luxury-wall.png"
+                             "/images/scenes/cloud-sandbar-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-035",
@@ -1820,12 +1813,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/magnolia-luxury.png",
+        "slab_image":  "/images/slabs/magnolia-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/magnolia-luxury-kitchen.png",
-                             "/images/scenes/magnolia-luxury-wall.png"
+                             "/images/scenes/magnolia-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-001",
@@ -1854,7 +1846,7 @@
         "in_stock_verified":  true,
         "slab_image":  "/images/slabs/rose-quartz-backlit-slab.jpg",
         "scene_images":  [
-                             "/images/scenes/rose-quartz-backlit-slab-bar.jpg"
+                             "/images/scenes/rose-quartz-backlit-slab-scene.jpg"
                          ],
         "image_status":  "ready"
     },
@@ -1914,12 +1906,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/amethyst-crystal-backlit-gem-slab.png",
+        "slab_image":  "/images/slabs/amethyst-crystal-backlit-gem-slab.jpg",
         "scene_images":  [
-                             "/images/scenes/amethyst-crystal-backlit-gem-slab-kitchen.png",
-                             "/images/scenes/amethyst-crystal-backlit-gem-slab-wall.png"
+                             "/images/scenes/amethyst-crystal-backlit-gem-slab-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-004",
@@ -1946,12 +1937,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/blue-agate-backlit-gem-slab.png",
+        "slab_image":  "/images/slabs/blue-agate-backlit-gem-slab.jpg",
         "scene_images":  [
-                             "/images/scenes/blue-agate-backlit-gem-slab-kitchen.png",
-                             "/images/scenes/blue-agate-backlit-gem-slab-wall.png"
+                             "/images/scenes/blue-agate-backlit-gem-slab-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-005",
@@ -1978,12 +1968,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/petrified-wood-luxury-gem-slab.png",
+        "slab_image":  "/images/slabs/petrified-wood-luxury-gem-slab.jpg",
         "scene_images":  [
-                             "/images/scenes/petrified-wood-luxury-gem-slab-kitchen.png",
-                             "/images/scenes/petrified-wood-luxury-gem-slab-wall.png"
+                             "/images/scenes/petrified-wood-luxury-gem-slab-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-006",
@@ -2010,12 +1999,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/persian-white-onyx.png",
+        "slab_image":  "/images/slabs/persian-white-onyx.jpg",
         "scene_images":  [
-                             "/images/scenes/persian-white-onyx-kitchen.png",
-                             "/images/scenes/persian-white-onyx-wall.png"
+                             "/images/scenes/persian-white-onyx-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-007",
@@ -2042,12 +2030,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/golden-vein-onyx.png",
+        "slab_image":  "/images/slabs/golden-vein-onyx.jpg",
         "scene_images":  [
-                             "/images/scenes/golden-vein-onyx-kitchen.png",
-                             "/images/scenes/golden-vein-onyx-wall.png"
+                             "/images/scenes/golden-vein-onyx-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-008",
@@ -2074,12 +2061,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/peacock-green-onyx.png",
+        "slab_image":  "/images/slabs/peacock-green-onyx.jpg",
         "scene_images":  [
-                             "/images/scenes/peacock-green-onyx-kitchen.png",
-                             "/images/scenes/peacock-green-onyx-wall.png"
+                             "/images/scenes/peacock-green-onyx-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-009",
@@ -2106,12 +2092,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/celadon-jade-onyx.png",
+        "slab_image":  "/images/slabs/celadon-jade-onyx.jpg",
         "scene_images":  [
-                             "/images/scenes/celadon-jade-onyx-kitchen.png",
-                             "/images/scenes/celadon-jade-onyx-wall.png"
+                             "/images/scenes/celadon-jade-onyx-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-010",
@@ -2138,12 +2123,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/red-dragon-onyx.png",
+        "slab_image":  "/images/slabs/red-dragon-onyx.jpg",
         "scene_images":  [
-                             "/images/scenes/red-dragon-onyx-kitchen.png",
-                             "/images/scenes/red-dragon-onyx-wall.png"
+                             "/images/scenes/red-dragon-onyx-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-011",
@@ -2170,12 +2154,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/honey-onyx-amber-onyx.png",
+        "slab_image":  "/images/slabs/honey-onyx-amber-onyx.jpg",
         "scene_images":  [
-                             "/images/scenes/honey-onyx-amber-onyx-kitchen.png",
-                             "/images/scenes/honey-onyx-amber-onyx-wall.png"
+                             "/images/scenes/honey-onyx-amber-onyx-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-012",
@@ -2202,12 +2185,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/vein-cut-white-onyx.png",
+        "slab_image":  "/images/slabs/vein-cut-white-onyx.jpg",
         "scene_images":  [
-                             "/images/scenes/vein-cut-white-onyx-kitchen.png",
-                             "/images/scenes/vein-cut-white-onyx-wall.png"
+                             "/images/scenes/vein-cut-white-onyx-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-001",
@@ -2413,12 +2395,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/ariston-white-marble.png",
+        "slab_image":  "/images/slabs/ariston-white-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/ariston-white-marble-kitchen.png",
-                             "/images/scenes/ariston-white-marble-wall.png"
+                             "/images/scenes/ariston-white-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-007",
@@ -2449,12 +2430,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/volakas-white-marble.png",
+        "slab_image":  "/images/slabs/volakas-white-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/volakas-white-marble-kitchen.png",
-                             "/images/scenes/volakas-white-marble-wall.png"
+                             "/images/scenes/volakas-white-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-008",
@@ -2485,12 +2465,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/bianco-dolomite-snow-white.png",
+        "slab_image":  "/images/slabs/bianco-dolomite-snow-white.jpg",
         "scene_images":  [
-                             "/images/scenes/bianco-dolomite-snow-white-kitchen.png",
-                             "/images/scenes/bianco-dolomite-snow-white-wall.png"
+                             "/images/scenes/bianco-dolomite-snow-white-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-009",
@@ -2556,12 +2535,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/ice-statuario-marble.png",
+        "slab_image":  "/images/slabs/ice-statuario-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/ice-statuario-marble-kitchen.png",
-                             "/images/scenes/ice-statuario-marble-wall.png"
+                             "/images/scenes/ice-statuario-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-011",
@@ -2592,12 +2570,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/thassos-crystal-white.png",
+        "slab_image":  "/images/slabs/thassos-crystal-white.jpg",
         "scene_images":  [
-                             "/images/scenes/thassos-crystal-white-kitchen.png",
-                             "/images/scenes/thassos-crystal-white-wall.png"
+                             "/images/scenes/thassos-crystal-white-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-012",
@@ -2628,12 +2605,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/evening-cloud-white.png",
+        "slab_image":  "/images/slabs/evening-cloud-white.jpg",
         "scene_images":  [
-                             "/images/scenes/evening-cloud-white-kitchen.png",
-                             "/images/scenes/evening-cloud-white-wall.png"
+                             "/images/scenes/evening-cloud-white-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-013",
@@ -2699,12 +2675,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/hermes-grey-marble.png",
+        "slab_image":  "/images/slabs/hermes-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/hermes-grey-marble-kitchen.png",
-                             "/images/scenes/hermes-grey-marble-wall.png"
+                             "/images/scenes/hermes-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-015",
@@ -2735,12 +2710,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/hermes-blue-grey-marble.png",
+        "slab_image":  "/images/slabs/hermes-blue-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/hermes-blue-grey-marble-kitchen.png",
-                             "/images/scenes/hermes-blue-grey-marble-wall.png"
+                             "/images/scenes/hermes-blue-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-016",
@@ -2771,12 +2745,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/castle-grey-bruce-grey.png",
+        "slab_image":  "/images/slabs/castle-grey-bruce-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/castle-grey-bruce-grey-kitchen.png",
-                             "/images/scenes/castle-grey-bruce-grey-wall.png"
+                             "/images/scenes/castle-grey-bruce-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-017",
@@ -2807,12 +2780,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/gordon-grey-blancpain-grey.png",
+        "slab_image":  "/images/slabs/gordon-grey-blancpain-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/gordon-grey-blancpain-grey-kitchen.png",
-                             "/images/scenes/gordon-grey-blancpain-grey-wall.png"
+                             "/images/scenes/gordon-grey-blancpain-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-018",
@@ -2878,12 +2850,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/calacatta-grey-turkish-quarry.png",
+        "slab_image":  "/images/slabs/calacatta-grey-turkish-quarry.jpg",
         "scene_images":  [
-                             "/images/scenes/calacatta-grey-turkish-quarry-kitchen.png",
-                             "/images/scenes/calacatta-grey-turkish-quarry-wall.png"
+                             "/images/scenes/calacatta-grey-turkish-quarry-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-020",
