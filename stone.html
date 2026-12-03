@@ -65,32 +65,39 @@
           <div style="font-size:12px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:12px;">
             Request Live Slab Photos &amp; Factory Quote
           </div>
-          <div class="inquiry-grid">
-            <select id="inq-order-type">
-              <option value="Wholesale Full Slabs">Order: Wholesale Full Slabs</option>
-              <option value="Custom Cut-to-Size / CNC">Order: Custom Cut-to-Size / CNC</option>
-              <option value="Turnkey Villa / Hotel Project">Order: Villa / Hotel Project</option>
-            </select>
-            <select id="inq-thickness">
-              <option value="20mm (3/4 inch)">Thickness: 20mm (3/4")</option>
-              <option value="30mm (1-1/4 inch)">Thickness: 30mm (1-1/4")</option>
-              <option value="18mm">Thickness: 18mm</option>
-            </select>
-            <select id="inq-finish">
-              <option value="Polished">Finish: Polished</option>
-              <option value="Honed (Matte)">Finish: Honed (Matte)</option>
-              <option value="Leathered">Finish: Leathered</option>
-            </select>
-            <input type="text" id="inq-qty" placeholder="Est. Quantity (e.g. 120 m² / 1 container)" />
-          </div>
-          <div style="margin-bottom:14px;">
-            <input type="text" id="inq-dest" style="width:100%; padding:10px 12px; border:1px solid var(--border-light); border-radius:4px; font-size:13px;" placeholder="Destination Port / City (e.g. Los Angeles, Dubai, Sydney)" />
-          </div>
-          <div class="inquiry-actions">
-            <button type="button" class="btn-gold" id="btn-whatsapp-inq">WhatsApp Quote</button>
-            <button type="button" class="btn-gold" id="btn-email-inq" style="background:#181715; color:#fff;">Email info@marblecost.com</button>
-            <button type="button" class="toggle-chip" id="btn-copy-inq">Copy Inquiry</button>
-          </div>
+          <form id="stone-quote-form" action="https://formspree.io/f/mgayweko" method="POST">
+            <input type="hidden" name="stone_name" id="inq-stone-name" />
+            <input type="hidden" name="stone_sku" id="inq-stone-sku" />
+            <input type="hidden" name="stone_category" id="inq-stone-cat" />
+            <div class="inquiry-grid">
+              <input type="text" id="inq-name" name="name" required placeholder="Your Name *" />
+              <input type="email" id="inq-email" name="email" required placeholder="Your Email *" />
+              <select id="inq-order-type" name="inquiry_type">
+                <option value="Wholesale Full Slabs">Order: Wholesale Full Slabs</option>
+                <option value="Custom Cut-to-Size / CNC">Order: Custom Cut-to-Size / CNC</option>
+                <option value="Turnkey Villa / Hotel Project">Order: Villa / Hotel Project</option>
+              </select>
+              <select id="inq-thickness" name="thickness">
+                <option value="20mm (3/4 inch)">Thickness: 20mm (3/4")</option>
+                <option value="30mm (1-1/4 inch)">Thickness: 30mm (1-1/4")</option>
+                <option value="18mm">Thickness: 18mm</option>
+              </select>
+              <select id="inq-finish" name="finish">
+                <option value="Polished">Finish: Polished</option>
+                <option value="Honed (Matte)">Finish: Honed (Matte)</option>
+                <option value="Leathered">Finish: Leathered</option>
+              </select>
+              <input type="text" id="inq-qty" name="quantity" placeholder="Est. Qty (e.g. 120 m² / 1 container)" />
+            </div>
+            <div style="margin-bottom:12px;">
+              <input type="text" id="inq-dest" name="destination" style="width:100%; padding:10px 12px; border:1px solid var(--border-light); border-radius:4px; font-size:13px;" placeholder="Destination Port / City &amp; WhatsApp (optional)" />
+            </div>
+            <div id="stone-form-status" style="display:none; padding:10px 12px; border-radius:5px; font-size:12.5px; margin-bottom:12px;"></div>
+            <div class="inquiry-actions">
+              <button type="submit" class="btn-gold" id="btn-submit-stone-form">Submit Quote Request</button>
+              <button type="button" class="btn-gold" id="btn-whatsapp-inq" style="background:#181715; color:#fff;">WhatsApp Quote</button>
+            </div>
+          </form>
         </div>
       </div>
     </div>

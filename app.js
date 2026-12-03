@@ -1,8 +1,43 @@
 // Marble Cost — Multi-Page Architectural Stone App (Zero-build Cloudflare Pages / Workers ready)
 const CONTACT_CONFIG = {
   email: 'info@marblecost.com',
-  whatsappNumber: '8618702620038'
+  whatsappNumber: '8618702620038',
+  formspreeEndpoint: 'https://formspree.io/f/mgayweko'
 };
+
+async function submitToFormspree(formEl, statusEl, submitBtn, defaultBtnText) {
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+  statusEl.style.display = 'none';
+
+  try {
+    const formData = new FormData(formEl);
+    const res = await fetch(CONTACT_CONFIG.formspreeEndpoint, {
+      method: 'POST',
+      body: formData,
+      headers: { Accept: 'application/json' }
+    });
+    if (res.ok) {
+      statusEl.style.display = 'block';
+      statusEl.style.background = '#EAF5EC';
+      statusEl.style.color = '#1D5E2A';
+      statusEl.style.border = '1px solid #B7DFC0';
+      statusEl.textContent = '✓ Inquiry received! Our Shuitou team will send live slab photos & exact FOB/CIF pricing to your email within 12 hours.';
+      formEl.reset();
+    } else {
+      throw new Error('Submission failed');
+    }
+  } catch (err) {
+    statusEl.style.display = 'block';
+    statusEl.style.background = '#FDECEC';
+    statusEl.style.color = '#9B1C1C';
+    statusEl.style.border = '1px solid #F5B7B7';
+    statusEl.textContent = 'Could not submit form automatically. Please email info@marblecost.com or click WhatsApp directly.';
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = defaultBtnText;
+  }
+}
 
 const PAGE_SIZE = 24;
 
@@ -378,9 +413,24 @@ async function initStoneDetailPage() {
     thumbsBox.innerHTML = `<span style="font-size:13px; color:var(--text-secondary);">Live sequential slab photos &amp; videos sent immediately via WhatsApp or Email.</span>`;
   }
 
+  document.getElementById('inq-stone-name').value = currentStone.name;
+  document.getElementById('inq-stone-sku').value = currentStone.sku;
+  document.getElementById('inq-stone-cat').value = `${currentStone.category} (${currentStone.price_symbol})`;
+
+  const stoneForm = document.getElementById('stone-quote-form');
+  if (stoneForm) {
+    stoneForm.addEventListener('submit', e => {
+      e.preventDefault();
+      submitToFormspree(
+        stoneForm,
+        document.getElementById('stone-form-status'),
+        document.getElementById('btn-submit-stone-form'),
+        'Submit Quote Request'
+      );
+    });
+  }
+
   document.getElementById('btn-whatsapp-inq')?.addEventListener('click', () => sendStoneInquiry('whatsapp'));
-  document.getElementById('btn-email-inq')?.addEventListener('click', () => sendStoneInquiry('email'));
-  document.getElementById('btn-copy-inq')?.addEventListener('click', () => sendStoneInquiry('copy'));
 
   // Related stones
   const related = allProducts
@@ -440,26 +490,27 @@ async function initBlogPage() {
 }
 
 function initContactPage() {
-  const buildMsg = () => {
+  const contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', e => {
+      e.preventDefault();
+      submitToFormspree(
+        contactForm,
+        document.getElementById('contact-form-status'),
+        document.getElementById('c-submit-btn'),
+        'Submit Quote Request'
+      );
+    });
+  }
+
+  document.getElementById('c-send-wa')?.addEventListener('click', () => {
     const service = document.getElementById('c-service').value;
     const stones = document.getElementById('c-stones').value || 'Not specified';
     const qty = document.getElementById('c-qty').value || 'To be confirmed';
     const port = document.getElementById('c-port').value || 'Not specified';
     const notes = document.getElementById('c-notes').value || 'None';
-    return `Hello Marble Cost (Shuitou),\nI would like to request a factory quote:\n- Inquiry Type: ${service}\n- Stone(s): ${stones}\n- Quantity: ${qty}\n- Destination: ${port}\n- Notes: ${notes}`;
-  };
-  document.getElementById('c-send-wa')?.addEventListener('click', () => {
-    window.open(`https://wa.me/${CONTACT_CONFIG.whatsappNumber}?text=${encodeURIComponent(buildMsg())}`, '_blank');
-  });
-  document.getElementById('c-send-email')?.addEventListener('click', () => {
-    window.location.href = `mailto:${CONTACT_CONFIG.email}?subject=${encodeURIComponent('Marble Cost Factory Quote Request')}&body=${encodeURIComponent(buildMsg())}`;
-  });
-  document.getElementById('c-copy')?.addEventListener('click', () => {
-    navigator.clipboard.writeText(buildMsg()).then(() => {
-      const btn = document.getElementById('c-copy');
-      btn.textContent = '✓ Copied!';
-      setTimeout(() => { btn.textContent = 'Copy Message'; }, 1800);
-    });
+    const msg = `Hello Marble Cost (Shuitou),\nI would like to request a factory quote:\n- Inquiry Type: ${service}\n- Stone(s): ${stones}\n- Quantity: ${qty}\n- Destination: ${port}\n- Notes: ${notes}`;
+    window.open(`https://wa.me/${CONTACT_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
   });
 }
 

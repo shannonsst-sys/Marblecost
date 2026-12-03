@@ -66,38 +66,57 @@
       </div>
 
       <div class="contact-form-card">
-        <h2 style="font-family:var(--font-serif); font-size:32px; margin-bottom:18px;">Project &amp; Slab Quote Builder</h2>
-        <div class="form-group">
-          <label for="c-service">Inquiry Type</label>
-          <select id="c-service">
-            <option value="Wholesale Full Slabs (Container / Bundles)">Wholesale Full Slabs (Container / Bundles)</option>
-            <option value="Custom CNC Cut-to-Size / Kitchen &amp; Vanity">Custom CNC Cut-to-Size / Kitchen &amp; Vanity</option>
-            <option value="Turnkey Luxury Villa / Hotel Project">Turnkey Luxury Villa / Hotel Project</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="c-stones">Stone Name(s) or SKU</label>
-          <input type="text" id="c-stones" placeholder="e.g. Taj Mahal Quartzite, Calacatta Viola, Moleanos Limestone" />
-        </div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
-          <div class="form-group">
-            <label for="c-qty">Estimated Quantity</label>
-            <input type="text" id="c-qty" placeholder="e.g. 200 m² or 1×20ft container" />
+        <h2 style="font-family:var(--font-serif); font-size:32px; margin-bottom:18px;">Project &amp; Slab Quote Request</h2>
+        <form id="contact-form" action="https://formspree.io/f/mgayweko" method="POST">
+          <input type="hidden" name="_subject" value="New Marble Cost Quote Inquiry" />
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+            <div class="form-group">
+              <label for="c-name">Your Name *</label>
+              <input type="text" id="c-name" name="name" required placeholder="e.g. David Miller" />
+            </div>
+            <div class="form-group">
+              <label for="c-email">Business / Personal Email *</label>
+              <input type="email" id="c-email" name="email" required placeholder="you@company.com" />
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+            <div class="form-group">
+              <label for="c-phone">WhatsApp / Phone</label>
+              <input type="text" id="c-phone" name="phone" placeholder="+1 / +44 / +61 ..." />
+            </div>
+            <div class="form-group">
+              <label for="c-service">Inquiry Type</label>
+              <select id="c-service" name="inquiry_type">
+                <option value="Wholesale Full Slabs (Container / Bundles)">Wholesale Full Slabs (Container / Bundles)</option>
+                <option value="Custom CNC Cut-to-Size / Kitchen &amp; Vanity">Custom CNC Cut-to-Size / Kitchen &amp; Vanity</option>
+                <option value="Turnkey Luxury Villa / Hotel Project">Turnkey Luxury Villa / Hotel Project</option>
+              </select>
+            </div>
           </div>
           <div class="form-group">
-            <label for="c-port">Destination Port / Country</label>
-            <input type="text" id="c-port" placeholder="e.g. Los Angeles / London / Dubai" />
+            <label for="c-stones">Stone Name(s) or SKU</label>
+            <input type="text" id="c-stones" name="stones" placeholder="e.g. Taj Mahal Quartzite, Calacatta Viola, Moleanos Limestone" />
           </div>
-        </div>
-        <div class="form-group">
-          <label for="c-notes">Project Details (Thickness, Finish, CAD Drawings)</label>
-          <textarea id="c-notes" rows="4" placeholder="Tell us your preferred thickness (18/20/30mm), finish (Polished/Honed/Leathered), or project timeline..."></textarea>
-        </div>
-        <div style="display:flex; flex-wrap:wrap; gap:12px;">
-          <button type="button" class="btn-gold" id="c-send-wa">Send via WhatsApp</button>
-          <button type="button" class="btn-gold" id="c-send-email" style="background:#181715; color:#fff;">Send via Email</button>
-          <button type="button" class="toggle-chip" id="c-copy">Copy Message</button>
-        </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+            <div class="form-group">
+              <label for="c-qty">Estimated Quantity</label>
+              <input type="text" id="c-qty" name="quantity" placeholder="e.g. 200 m² or 1×20ft container" />
+            </div>
+            <div class="form-group">
+              <label for="c-port">Destination Port / Country</label>
+              <input type="text" id="c-port" name="destination" placeholder="e.g. Los Angeles / London / Dubai" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="c-notes">Project Details (Thickness, Finish, CAD Drawings)</label>
+            <textarea id="c-notes" name="message" rows="4" placeholder="Tell us your preferred thickness (18/20/30mm), finish (Polished/Honed/Leathered), or project timeline..."></textarea>
+          </div>
+          <div id="contact-form-status" style="display:none; padding:12px 14px; border-radius:6px; font-size:13px; margin-bottom:14px;"></div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <button type="submit" class="btn-gold" id="c-submit-btn">Submit Quote Request</button>
+            <button type="button" class="btn-gold" id="c-send-wa" style="background:#181715; color:#fff;">Or Chat on WhatsApp</button>
+          </div>
+        </form>
       </div>
     </div>
   </section>
