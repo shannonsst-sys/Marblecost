@@ -168,12 +168,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/snow-fox-luxury.png",
+        "slab_image":  "/images/slabs/snow-fox-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/snow-fox-luxury-kitchen.png",
-                             "/images/scenes/snow-fox-luxury-wall.png"
+                             "/images/scenes/snow-fox-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-003",
@@ -379,12 +378,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/calacatta-viola-white.png",
+        "slab_image":  "/images/slabs/calacatta-viola-white.jpg",
         "scene_images":  [
-                             "/images/scenes/calacatta-viola-white-kitchen.png",
-                             "/images/scenes/calacatta-viola-white-wall.png"
+                             "/images/scenes/calacatta-viola-white-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-009",
@@ -450,12 +448,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/bulgari-brown-armani-bronze.png",
+        "slab_image":  "/images/slabs/bulgari-brown-armani-bronze.jpg",
         "scene_images":  [
-                             "/images/scenes/bulgari-brown-armani-bronze-kitchen.png",
-                             "/images/scenes/bulgari-brown-armani-bronze-wall.png"
+                             "/images/scenes/bulgari-brown-armani-bronze-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-004",
@@ -486,12 +483,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/breeze-valley-macbeth-quartzite.png",
+        "slab_image":  "/images/slabs/breeze-valley-macbeth-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/breeze-valley-macbeth-quartzite-kitchen.png",
-                             "/images/scenes/breeze-valley-macbeth-quartzite-wall.png"
+                             "/images/scenes/breeze-valley-macbeth-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-005",
@@ -522,12 +518,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/brazilian-panda-white.png",
+        "slab_image":  "/images/slabs/brazilian-panda-white.jpg",
         "scene_images":  [
-                             "/images/scenes/brazilian-panda-white-kitchen.png",
-                             "/images/scenes/brazilian-panda-white-wall.png"
+                             "/images/scenes/brazilian-panda-white-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-006",
@@ -558,12 +553,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/brasilia-green-quartzite.png",
+        "slab_image":  "/images/slabs/brasilia-green-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/brasilia-green-quartzite-kitchen.png",
-                             "/images/scenes/brasilia-green-quartzite-wall.png"
+                             "/images/scenes/brasilia-green-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-011",
@@ -629,12 +623,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/pear-blossom-snow.png",
+        "slab_image":  "/images/slabs/pear-blossom-snow.jpg",
         "scene_images":  [
-                             "/images/scenes/pear-blossom-snow-kitchen.png",
-                             "/images/scenes/pear-blossom-snow-wall.png"
+                             "/images/scenes/pear-blossom-snow-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-007",
@@ -665,12 +658,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/glacier-emerald-quartzite.png",
+        "slab_image":  "/images/slabs/glacier-emerald-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/glacier-emerald-quartzite-kitchen.png",
-                             "/images/scenes/glacier-emerald-quartzite-wall.png"
+                             "/images/scenes/glacier-emerald-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-013",
@@ -701,12 +693,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/armani-black-galaxy-gold.png",
+        "slab_image":  "/images/slabs/armani-black-galaxy-gold.jpg",
         "scene_images":  [
-                             "/images/scenes/armani-black-galaxy-gold-kitchen.png",
-                             "/images/scenes/armani-black-galaxy-gold-wall.png"
+                             "/images/scenes/armani-black-galaxy-gold-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-014",
@@ -737,12 +728,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/glacier-green-namibia-green.png",
+        "slab_image":  "/images/slabs/glacier-green-namibia-green.jpg",
         "scene_images":  [
-                             "/images/scenes/glacier-green-namibia-green-kitchen.png",
-                             "/images/scenes/glacier-green-namibia-green-wall.png"
+                             "/images/scenes/glacier-green-namibia-green-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-008",
@@ -773,12 +763,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/azul-macaubas-blue-crystal.png",
+        "slab_image":  "/images/slabs/azul-macaubas-blue-crystal.jpg",
         "scene_images":  [
-                             "/images/scenes/azul-macaubas-blue-crystal-kitchen.png",
-                             "/images/scenes/azul-macaubas-blue-crystal-wall.png"
+                             "/images/scenes/azul-macaubas-blue-crystal-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-015",
@@ -844,12 +833,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/shangri-la-green-quartzite.png",
+        "slab_image":  "/images/slabs/shangri-la-green-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/shangri-la-green-quartzite-kitchen.png",
-                             "/images/scenes/shangri-la-green-quartzite-wall.png"
+                             "/images/scenes/shangri-la-green-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-010",
@@ -880,12 +868,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/shangri-la-grey-british-grey.png",
+        "slab_image":  "/images/slabs/shangri-la-grey-british-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/shangri-la-grey-british-grey-kitchen.png",
-                             "/images/scenes/shangri-la-grey-british-grey-wall.png"
+                             "/images/scenes/shangri-la-grey-british-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-011",
@@ -951,12 +938,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/sea-of-clouds-luxury.png",
+        "slab_image":  "/images/slabs/sea-of-clouds-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/sea-of-clouds-luxury-kitchen.png",
-                             "/images/scenes/sea-of-clouds-luxury-wall.png"
+                             "/images/scenes/sea-of-clouds-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-012",
@@ -1022,12 +1008,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/bianco-roma-white-roma.png",
+        "slab_image":  "/images/slabs/bianco-roma-white-roma.jpg",
         "scene_images":  [
-                             "/images/scenes/bianco-roma-white-roma-kitchen.png",
-                             "/images/scenes/bianco-roma-white-roma-wall.png"
+                             "/images/scenes/bianco-roma-white-roma-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-014",
@@ -1058,12 +1043,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/golden-silk-quartzite.png",
+        "slab_image":  "/images/slabs/golden-silk-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/golden-silk-quartzite-kitchen.png",
-                             "/images/scenes/golden-silk-quartzite-wall.png"
+                             "/images/scenes/golden-silk-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-017",
@@ -1094,12 +1078,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/andes-landscape-luxury.png",
+        "slab_image":  "/images/slabs/andes-landscape-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/andes-landscape-luxury-kitchen.png",
-                             "/images/scenes/andes-landscape-luxury-wall.png"
+                             "/images/scenes/andes-landscape-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-018",
@@ -1130,12 +1113,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/azul-bahia-bolivia-blue.png",
+        "slab_image":  "/images/slabs/azul-bahia-bolivia-blue.jpg",
         "scene_images":  [
-                             "/images/scenes/azul-bahia-bolivia-blue-kitchen.png",
-                             "/images/scenes/azul-bahia-bolivia-blue-wall.png"
+                             "/images/scenes/azul-bahia-bolivia-blue-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-019",
@@ -1166,12 +1148,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/emerald-four-seasons.png",
+        "slab_image":  "/images/slabs/emerald-four-seasons.jpg",
         "scene_images":  [
-                             "/images/scenes/emerald-four-seasons-kitchen.png",
-                             "/images/scenes/emerald-four-seasons-wall.png"
+                             "/images/scenes/emerald-four-seasons-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-015",
@@ -1204,7 +1185,7 @@
         "in_stock_verified":  true,
         "slab_image":  "/images/slabs/taj-mahal-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/taj-mahal-quartzite-kitchen.jpg"
+                             "/images/scenes/taj-mahal-quartzite-scene.jpg"
                          ],
         "image_status":  "ready"
     },
@@ -1237,12 +1218,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/tiffany-blue-quartzite.png",
+        "slab_image":  "/images/slabs/tiffany-blue-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/tiffany-blue-quartzite-kitchen.png",
-                             "/images/scenes/tiffany-blue-quartzite-wall.png"
+                             "/images/scenes/tiffany-blue-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-021",
@@ -1273,12 +1253,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/tiffany-green-luxury.png",
+        "slab_image":  "/images/slabs/tiffany-green-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/tiffany-green-luxury-kitchen.png",
-                             "/images/scenes/tiffany-green-luxury-wall.png"
+                             "/images/scenes/tiffany-green-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-022",
@@ -1309,12 +1288,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/dunhuang-fresco-luxury.png",
+        "slab_image":  "/images/slabs/dunhuang-fresco-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/dunhuang-fresco-luxury-kitchen.png",
-                             "/images/scenes/dunhuang-fresco-luxury-wall.png"
+                             "/images/scenes/dunhuang-fresco-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-023",
@@ -1345,12 +1323,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/sandalwood-snow-luxury.png",
+        "slab_image":  "/images/slabs/sandalwood-snow-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/sandalwood-snow-luxury-kitchen.png",
-                             "/images/scenes/sandalwood-snow-luxury-wall.png"
+                             "/images/scenes/sandalwood-snow-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-024",
@@ -1381,12 +1358,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/golden-flame-luxury.png",
+        "slab_image":  "/images/slabs/golden-flame-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/golden-flame-luxury-kitchen.png",
-                             "/images/scenes/golden-flame-luxury-wall.png"
+                             "/images/scenes/golden-flame-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-025",
@@ -1417,12 +1393,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/imperial-rose-quartzite.png",
+        "slab_image":  "/images/slabs/imperial-rose-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/imperial-rose-quartzite-kitchen.png",
-                             "/images/scenes/imperial-rose-quartzite-wall.png"
+                             "/images/scenes/imperial-rose-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-026",
@@ -1453,12 +1428,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/picasso-green-luxury.png",
+        "slab_image":  "/images/slabs/picasso-green-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/picasso-green-luxury-kitchen.png",
-                             "/images/scenes/picasso-green-luxury-wall.png"
+                             "/images/scenes/picasso-green-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-027",
@@ -1489,12 +1463,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/amazonite-green.png",
+        "slab_image":  "/images/slabs/amazonite-green.jpg",
         "scene_images":  [
-                             "/images/scenes/amazonite-green-kitchen.png",
-                             "/images/scenes/amazonite-green-wall.png"
+                             "/images/scenes/amazonite-green-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-016",
@@ -1525,12 +1498,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/victoria-green-quartzite.png",
+        "slab_image":  "/images/slabs/victoria-green-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/victoria-green-quartzite-kitchen.png",
-                             "/images/scenes/victoria-green-quartzite-wall.png"
+                             "/images/scenes/victoria-green-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-028",
@@ -1561,12 +1533,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/ice-jade-cold-emerald.png",
+        "slab_image":  "/images/slabs/ice-jade-cold-emerald.jpg",
         "scene_images":  [
-                             "/images/scenes/ice-jade-cold-emerald-kitchen.png",
-                             "/images/scenes/ice-jade-cold-emerald-wall.png"
+                             "/images/scenes/ice-jade-cold-emerald-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-029",
