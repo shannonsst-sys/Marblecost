@@ -50,6 +50,8 @@ let allBlogPosts = [];
 
 const state = {
   category: 'All',
+  color: 'all',
+  origin: 'all',
   stars: 'all',
   search: '',
   onlyRendered: false,
@@ -287,6 +289,18 @@ function bindCollectionEvents() {
     applyFilters();
   });
 
+  document.getElementById('color-filter')?.addEventListener('change', e => {
+    state.color = e.target.value;
+    visibleCount = PAGE_SIZE;
+    applyFilters();
+  });
+
+  document.getElementById('origin-filter')?.addEventListener('change', e => {
+    state.origin = e.target.value;
+    visibleCount = PAGE_SIZE;
+    applyFilters();
+  });
+
   document.getElementById('star-filter')?.addEventListener('change', e => {
     state.stars = e.target.value;
     visibleCount = PAGE_SIZE;
@@ -316,12 +330,14 @@ function bindCollectionEvents() {
 function applyFilters() {
   filteredProducts = allProducts.filter(p => {
     if (state.category !== 'All' && p.category !== state.category) return false;
+    if (state.color !== 'all' && p.color_group !== state.color) return false;
+    if (state.origin !== 'all' && p.origin !== state.origin) return false;
     if (state.stars !== 'all' && String(p.price_stars) !== state.stars) return false;
     if (state.onlyRendered && p.image_status !== 'ready') return false;
     if (state.onlyBacklit && !p.backlit_capable) return false;
     if (state.onlyBookmatch && !p.bookmatch_available) return false;
     if (state.search) {
-      const hay = `${p.name} ${p.sku} ${p.category} ${p.origin} ${p.color_family} ${p.vein_style}`.toLowerCase();
+      const hay = `${p.name} ${p.sku} ${p.category} ${p.origin} ${p.color_group || ''} ${p.color_family} ${p.vein_style}`.toLowerCase();
       if (!hay.includes(state.search)) return false;
     }
     return true;

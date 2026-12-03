@@ -6,7 +6,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Black / Silver-Gold",
         "vein_style":  "Crystalline Dramatic",
         "available_thickness":  [
@@ -32,7 +32,8 @@
         "scene_images":  [
                              "/images/scenes/platinum-diamond-starry-galaxy-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-QZ-002",
@@ -41,7 +42,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Black / Gold",
         "vein_style":  "Dramatic Flowing",
         "available_thickness":  [
@@ -67,7 +68,8 @@
         "scene_images":  [
                              "/images/scenes/cosmic-black-black-taurus-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-QZ-003",
@@ -76,7 +78,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Cream / Translucent / Black-Gold",
         "vein_style":  "Brecciated Crystal",
         "available_thickness":  [
@@ -102,7 +104,8 @@
         "scene_images":  [
                              "/images/scenes/patagonia-quartzite-wall.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-LX-001",
@@ -111,7 +114,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "White / Silver-Blue",
         "vein_style":  "Expressive Natural",
         "available_thickness":  [
@@ -137,7 +140,8 @@
         "scene_images":  [
                              "/images/scenes/snow-mountain-orchid-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-LX-002",
@@ -146,7 +150,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "White / Charcoal-Gold",
         "vein_style":  "Bold Organic",
         "available_thickness":  [
@@ -172,7 +176,8 @@
         "scene_images":  [
                              "/images/scenes/snow-fox-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-LX-003",
@@ -181,7 +186,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Cream / Gold / Dark",
         "vein_style":  "Artistic Dramatic",
         "available_thickness":  [
@@ -207,7 +212,8 @@
         "scene_images":  [
                              "/images/scenes/peacock-gold-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LX-004",
@@ -216,7 +222,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil / Norway",
+        "origin":  "Imported",
         "color_family":  "Mint Green / Multi-Tone",
         "vein_style":  "Flowing Watercolor",
         "available_thickness":  [
@@ -242,7 +248,8 @@
         "scene_images":  [
                              "/images/scenes/mint-emerald-norwegian-rose-green-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-005",
@@ -251,7 +258,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "France",
+        "origin":  "Imported",
         "color_family":  "Jet Black / Pure White",
         "vein_style":  "High-Contrast Breccia",
         "available_thickness":  [
@@ -277,7 +284,8 @@
         "scene_images":  [
                              "/images/scenes/noir-grand-antique-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-LX-006",
@@ -286,7 +294,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Creamy White / Burgundy",
         "vein_style":  "Bold Breccia",
         "available_thickness":  [
@@ -312,7 +320,8 @@
         "scene_images":  [
                              "/images/scenes/calacatta-viola-kitchen.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-LX-007",
@@ -321,7 +330,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Blush Pink / Burgundy-White",
         "vein_style":  "Romantic Breccia",
         "available_thickness":  [
@@ -347,7 +356,8 @@
         "scene_images":  [
                              "/images/scenes/calacatta-viola-rose-smoky-pink-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-LX-008",
@@ -356,7 +366,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Pure White / Soft Violet",
         "vein_style":  "Artistic Breccia",
         "available_thickness":  [
@@ -382,7 +392,8 @@
         "scene_images":  [
                              "/images/scenes/calacatta-viola-white-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-LX-009",
@@ -391,7 +402,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Emerald Green / White",
         "vein_style":  "Crystal Veining",
         "available_thickness":  [
@@ -417,7 +428,8 @@
         "scene_images":  [
                              "/images/scenes/bulgari-emerald-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-010",
@@ -426,7 +438,7 @@
         "category":  "Luxury Stone",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy / Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Bronze / Espresso",
         "vein_style":  "Organic Veining",
         "available_thickness":  [
@@ -452,7 +464,8 @@
         "scene_images":  [
                              "/images/scenes/bulgari-brown-armani-bronze-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-QZ-004",
@@ -461,7 +474,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Soft Grey-Green / Ivory",
         "vein_style":  "Fluid Movement",
         "available_thickness":  [
@@ -487,7 +500,8 @@
         "scene_images":  [
                              "/images/scenes/breeze-valley-macbeth-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-QZ-005",
@@ -496,7 +510,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "White / Bold Black",
         "vein_style":  "Sweeping Ink Veins",
         "available_thickness":  [
@@ -522,7 +536,8 @@
         "scene_images":  [
                              "/images/scenes/brazilian-panda-white-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-QZ-006",
@@ -531,7 +546,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Deep Forest Green",
         "vein_style":  "Organic Movement",
         "available_thickness":  [
@@ -557,7 +572,8 @@
         "scene_images":  [
                              "/images/scenes/brasilia-green-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-011",
@@ -566,7 +582,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Black / Molten Gold",
         "vein_style":  "Sweeping Gold Veins",
         "available_thickness":  [
@@ -592,7 +608,8 @@
         "scene_images":  [
                              "/images/scenes/century-black-gold-prada-gold-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-LX-012",
@@ -601,7 +618,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm White / Delicate Grey",
         "vein_style":  "Soft Floral Movement",
         "available_thickness":  [
@@ -627,7 +644,8 @@
         "scene_images":  [
                              "/images/scenes/pear-blossom-snow-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-QZ-007",
@@ -636,7 +654,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Icy White / Jade Green",
         "vein_style":  "Translucent Flow",
         "available_thickness":  [
@@ -662,7 +680,8 @@
         "scene_images":  [
                              "/images/scenes/glacier-emerald-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-013",
@@ -671,7 +690,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Deep Black / Champagne Gold",
         "vein_style":  "Starry Flowing",
         "available_thickness":  [
@@ -697,7 +716,8 @@
         "scene_images":  [
                              "/images/scenes/armani-black-galaxy-gold-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-LX-014",
@@ -706,7 +726,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Namibia",
+        "origin":  "Imported",
         "color_family":  "Celadon / Seafoam Green",
         "vein_style":  "Soft Flowing",
         "available_thickness":  [
@@ -732,7 +752,8 @@
         "scene_images":  [
                              "/images/scenes/glacier-green-namibia-green-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-QZ-008",
@@ -741,7 +762,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Sky Blue / White Quartz",
         "vein_style":  "Linear Ocean Wave",
         "available_thickness":  [
@@ -767,7 +788,8 @@
         "scene_images":  [
                              "/images/scenes/azul-macaubas-blue-crystal-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-LX-015",
@@ -776,7 +798,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Rich Lake Green / Gold",
         "vein_style":  "Dramatic Organic",
         "available_thickness":  [
@@ -802,7 +824,8 @@
         "scene_images":  [
                              "/images/scenes/como-green-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-QZ-009",
@@ -811,7 +834,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Emerald / Warm Gold",
         "vein_style":  "Layered Landscape",
         "available_thickness":  [
@@ -837,7 +860,8 @@
         "scene_images":  [
                              "/images/scenes/shangri-la-green-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-QZ-010",
@@ -846,7 +870,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Taupe Grey",
         "vein_style":  "Cloudy Flowing",
         "available_thickness":  [
@@ -872,7 +896,8 @@
         "scene_images":  [
                              "/images/scenes/shangri-la-grey-british-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-QZ-011",
@@ -881,7 +906,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Deep Emerald / Midnight Green",
         "vein_style":  "Linear Cosmic",
         "available_thickness":  [
@@ -907,7 +932,8 @@
         "scene_images":  [
                              "/images/scenes/starry-road-dior-emerald-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-016",
@@ -916,7 +942,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Misty White / Soft Grey",
         "vein_style":  "Dreamy Cloud Flow",
         "available_thickness":  [
@@ -942,7 +968,8 @@
         "scene_images":  [
                              "/images/scenes/sea-of-clouds-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-QZ-012",
@@ -951,7 +978,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Pure Crystalline White",
         "vein_style":  "Translucent Crystal",
         "available_thickness":  [
@@ -977,7 +1004,8 @@
         "scene_images":  [
                              "/images/scenes/cristallo-white-translucent-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-QZ-013",
@@ -986,7 +1014,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Ivory / Bronze Veins",
         "vein_style":  "Artistic Lightning",
         "available_thickness":  [
@@ -1012,7 +1040,8 @@
         "scene_images":  [
                              "/images/scenes/bianco-roma-white-roma-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-QZ-014",
@@ -1021,7 +1050,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Champagne Gold / Cream",
         "vein_style":  "Silky Linear",
         "available_thickness":  [
@@ -1047,7 +1076,8 @@
         "scene_images":  [
                              "/images/scenes/golden-silk-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LX-017",
@@ -1056,7 +1086,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil / Peru",
+        "origin":  "Imported",
         "color_family":  "Earthy Charcoal / Rust Gold",
         "vein_style":  "Mountain Landscape",
         "available_thickness":  [
@@ -1082,7 +1112,8 @@
         "scene_images":  [
                              "/images/scenes/andes-landscape-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-LX-018",
@@ -1091,7 +1122,7 @@
         "category":  "Luxury Stone",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil / Bolivia",
+        "origin":  "Imported",
         "color_family":  "Royal Cobalt Blue / Gold",
         "vein_style":  "Sodalite Crystal",
         "available_thickness":  [
@@ -1117,7 +1148,8 @@
         "scene_images":  [
                              "/images/scenes/azul-bahia-bolivia-blue-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-LX-019",
@@ -1126,7 +1158,7 @@
         "category":  "Luxury Stone",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Vibrant Emerald / Multi-Green",
         "vein_style":  "Botanical Dramatic",
         "available_thickness":  [
@@ -1152,7 +1184,8 @@
         "scene_images":  [
                              "/images/scenes/emerald-four-seasons-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-QZ-015",
@@ -1161,7 +1194,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Ivory / Soft Gold",
         "vein_style":  "Soft Flowing",
         "available_thickness":  [
@@ -1187,7 +1220,8 @@
         "scene_images":  [
                              "/images/scenes/taj-mahal-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-LX-020",
@@ -1196,7 +1230,7 @@
         "category":  "Luxury Stone",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Tiffany Turquoise / White",
         "vein_style":  "Crystal Flow",
         "available_thickness":  [
@@ -1222,7 +1256,8 @@
         "scene_images":  [
                              "/images/scenes/tiffany-blue-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-LX-021",
@@ -1231,7 +1266,7 @@
         "category":  "Luxury Stone",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Turquoise Green / Cream",
         "vein_style":  "Expressive Crystal",
         "available_thickness":  [
@@ -1257,7 +1292,8 @@
         "scene_images":  [
                              "/images/scenes/tiffany-green-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-022",
@@ -1266,7 +1302,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Ochre / Gold / Teal",
         "vein_style":  "Artistic Mural",
         "available_thickness":  [
@@ -1292,7 +1328,8 @@
         "scene_images":  [
                              "/images/scenes/dunhuang-fresco-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-LX-023",
@@ -1301,7 +1338,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Sandalwood / Ivory",
         "vein_style":  "Organic Flowing",
         "available_thickness":  [
@@ -1327,7 +1364,8 @@
         "scene_images":  [
                              "/images/scenes/sandalwood-snow-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-LX-024",
@@ -1336,7 +1374,7 @@
         "category":  "Luxury Stone",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Amber Gold / Deep Bronze",
         "vein_style":  "Flame Movement",
         "available_thickness":  [
@@ -1362,7 +1400,8 @@
         "scene_images":  [
                              "/images/scenes/golden-flame-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-LX-025",
@@ -1371,7 +1410,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Deep Rose / Wine / Gold",
         "vein_style":  "Dramatic Flowing",
         "available_thickness":  [
@@ -1397,7 +1436,8 @@
         "scene_images":  [
                              "/images/scenes/imperial-rose-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-LX-026",
@@ -1406,7 +1446,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Sage \u0026 Forest Green / Cream",
         "vein_style":  "Abstract Painterly",
         "available_thickness":  [
@@ -1432,7 +1472,8 @@
         "scene_images":  [
                              "/images/scenes/picasso-green-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-027",
@@ -1441,7 +1482,7 @@
         "category":  "Luxury Stone",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Turquoise Emerald / White",
         "vein_style":  "Translucent Gem",
         "available_thickness":  [
@@ -1467,7 +1508,8 @@
         "scene_images":  [
                              "/images/scenes/amazonite-green-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-QZ-016",
@@ -1476,7 +1518,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Olive Emerald / White",
         "vein_style":  "Flowing Wave",
         "available_thickness":  [
@@ -1502,7 +1544,8 @@
         "scene_images":  [
                              "/images/scenes/victoria-green-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-028",
@@ -1511,7 +1554,7 @@
         "category":  "Luxury Stone",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "China / Imported",
+        "origin":  "China",
         "color_family":  "White / Emerald / Black",
         "vein_style":  "Crisp Botanical",
         "available_thickness":  [
@@ -1537,7 +1580,8 @@
         "scene_images":  [
                              "/images/scenes/ice-jade-cold-emerald-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-029",
@@ -1546,7 +1590,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Smoky Violet / Mauve",
         "vein_style":  "Cloudy Flowing",
         "available_thickness":  [
@@ -1572,7 +1616,8 @@
         "scene_images":  [
                              "/images/scenes/amethyst-mist-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Purple \u0026 Multi"
     },
     {
         "sku":  "MC-QZ-017",
@@ -1581,7 +1626,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Gold / Blue / Terracotta",
         "vein_style":  "Watercolor Waves",
         "available_thickness":  [
@@ -1607,7 +1652,8 @@
         "scene_images":  [
                              "/images/scenes/rainbow-impression-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-LX-030",
@@ -1616,7 +1662,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Terracotta / Gold / Cream",
         "vein_style":  "Layered Canyon",
         "available_thickness":  [
@@ -1642,7 +1688,8 @@
         "scene_images":  [
                              "/images/scenes/danxia-multi-color-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-LX-031",
@@ -1651,7 +1698,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Deep Teal / Gold Veins",
         "vein_style":  "Dramatic Movement",
         "available_thickness":  [
@@ -1677,7 +1724,8 @@
         "scene_images":  [
                              "/images/scenes/emerald-pool-gold-sand-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-032",
@@ -1686,7 +1734,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Black / Rose Gold",
         "vein_style":  "Expressive Veining",
         "available_thickness":  [
@@ -1712,7 +1760,8 @@
         "scene_images":  [
                              "/images/scenes/black-gold-rose-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-LX-033",
@@ -1721,7 +1770,7 @@
         "category":  "Luxury Stone",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Icy Sky Blue / Translucent White",
         "vein_style":  "Ethereal Cloud",
         "available_thickness":  [
@@ -1747,7 +1796,8 @@
         "scene_images":  [
                              "/images/scenes/mirror-of-the-sky-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-LX-034",
@@ -1756,7 +1806,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Sand / Cream / Gold",
         "vein_style":  "Sweeping Dune",
         "available_thickness":  [
@@ -1782,7 +1832,8 @@
         "scene_images":  [
                              "/images/scenes/cloud-sandbar-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LX-035",
@@ -1791,7 +1842,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Ivory / Rose-Taupe",
         "vein_style":  "Flowing Organic",
         "available_thickness":  [
@@ -1817,7 +1868,8 @@
         "scene_images":  [
                              "/images/scenes/magnolia-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-OX-001",
@@ -1826,7 +1878,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil / Madagascar",
+        "origin":  "Imported",
         "color_family":  "Translucent Rose Pink",
         "vein_style":  "Crystalline Gem",
         "available_thickness":  [
@@ -1848,7 +1900,8 @@
         "scene_images":  [
                              "/images/scenes/rose-quartz-backlit-slab-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-OX-002",
@@ -1879,7 +1932,8 @@
         "scene_images":  [
                              "/images/scenes/green-fluorite-backlit-gem-slab-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-OX-003",
@@ -1888,7 +1942,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Deep Royal Purple",
         "vein_style":  "Crystalline Gem",
         "available_thickness":  [
@@ -1910,7 +1964,8 @@
         "scene_images":  [
                              "/images/scenes/amethyst-crystal-backlit-gem-slab-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Purple \u0026 Multi"
     },
     {
         "sku":  "MC-OX-004",
@@ -1919,7 +1974,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Electric Ocean Blue",
         "vein_style":  "Concentric Agate",
         "available_thickness":  [
@@ -1941,7 +1996,8 @@
         "scene_images":  [
                              "/images/scenes/blue-agate-backlit-gem-slab-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-OX-005",
@@ -1950,7 +2006,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  5,
         "price_symbol":  "★★★★★",
-        "origin":  "Indonesia / Madagascar",
+        "origin":  "Imported",
         "color_family":  "Warm Amber / Espresso",
         "vein_style":  "Fossilized Wood Grain",
         "available_thickness":  [
@@ -1972,7 +2028,8 @@
         "scene_images":  [
                              "/images/scenes/petrified-wood-luxury-gem-slab-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-OX-006",
@@ -1981,7 +2038,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Iran",
+        "origin":  "Imported",
         "color_family":  "Pure Translucent White",
         "vein_style":  "Soft Cloud Onyx",
         "available_thickness":  [
@@ -2003,7 +2060,8 @@
         "scene_images":  [
                              "/images/scenes/persian-white-onyx-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-OX-007",
@@ -2012,7 +2070,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Iran / Turkey",
+        "origin":  "Imported",
         "color_family":  "Honey Gold / Warm Cream",
         "vein_style":  "Linear Banded Onyx",
         "available_thickness":  [
@@ -2034,7 +2092,8 @@
         "scene_images":  [
                              "/images/scenes/golden-vein-onyx-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-OX-008",
@@ -2043,7 +2102,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Iran / Pakistan",
+        "origin":  "Imported",
         "color_family":  "Jade Green / Gold",
         "vein_style":  "Swirling Onyx",
         "available_thickness":  [
@@ -2065,7 +2124,8 @@
         "scene_images":  [
                              "/images/scenes/peacock-green-onyx-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-OX-009",
@@ -2074,7 +2134,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Iran / China",
+        "origin":  "Imported",
         "color_family":  "Translucent Celadon Green",
         "vein_style":  "Cloudy Jade",
         "available_thickness":  [
@@ -2096,7 +2156,8 @@
         "scene_images":  [
                              "/images/scenes/celadon-jade-onyx-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-OX-010",
@@ -2105,7 +2166,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Iran",
+        "origin":  "Imported",
         "color_family":  "Amber Red / Ivory",
         "vein_style":  "Dramatic Onyx",
         "available_thickness":  [
@@ -2127,7 +2188,8 @@
         "scene_images":  [
                              "/images/scenes/red-dragon-onyx-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-OX-011",
@@ -2136,7 +2198,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Iran / Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Honey Amber",
         "vein_style":  "Translucent Cloud",
         "available_thickness":  [
@@ -2158,7 +2220,8 @@
         "scene_images":  [
                              "/images/scenes/honey-onyx-amber-onyx-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-OX-012",
@@ -2167,7 +2230,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Iran",
+        "origin":  "Imported",
         "color_family":  "Translucent Ivory White",
         "vein_style":  "Straight Linear",
         "available_thickness":  [
@@ -2189,7 +2252,8 @@
         "scene_images":  [
                              "/images/scenes/vein-cut-white-onyx-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-001",
@@ -2198,7 +2262,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Warm White / Bold Grey-Gold",
         "vein_style":  "Dramatic Organic",
         "available_thickness":  [
@@ -2224,7 +2288,8 @@
         "scene_images":  [
                              "/images/scenes/calacatta-white-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-MB-002",
@@ -2233,7 +2298,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Pure White / Soft Gold-Grey",
         "vein_style":  "Artistic Sweeping",
         "available_thickness":  [
@@ -2259,7 +2324,8 @@
         "scene_images":  [
                              "/images/scenes/fendi-white-calacatta-borghini-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-MB-003",
@@ -2268,7 +2334,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Bright White / Crisp Grey",
         "vein_style":  "Classic Bold Veins",
         "available_thickness":  [
@@ -2294,7 +2360,8 @@
         "scene_images":  [
                              "/images/scenes/statuario-white-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-004",
@@ -2303,7 +2370,7 @@
         "category":  "Marble",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Italy / Turkey",
+        "origin":  "Imported",
         "color_family":  "Cream / Charcoal / Gold",
         "vein_style":  "Abstract Painterly",
         "available_thickness":  [
@@ -2329,7 +2396,8 @@
         "scene_images":  [
                              "/images/scenes/arabescato-picasso-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-005",
@@ -2338,7 +2406,7 @@
         "category":  "Marble",
         "price_stars":  1,
         "price_symbol":  "★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Soft White / Light Grey",
         "vein_style":  "Feathery Classic",
         "available_thickness":  [
@@ -2364,7 +2432,8 @@
         "scene_images":  [
                              "/images/scenes/carrara-white-bianco-carrara-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-006",
@@ -2373,7 +2442,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Greece",
+        "origin":  "Imported",
         "color_family":  "Pure Milk White / Soft Grey",
         "vein_style":  "Delicate Linear",
         "available_thickness":  [
@@ -2399,7 +2468,8 @@
         "scene_images":  [
                              "/images/scenes/ariston-white-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-007",
@@ -2408,7 +2478,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Greece",
+        "origin":  "Imported",
         "color_family":  "Crisp White / Diagonal Grey",
         "vein_style":  "Diagonal Flowing",
         "available_thickness":  [
@@ -2434,7 +2504,8 @@
         "scene_images":  [
                              "/images/scenes/volakas-white-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-008",
@@ -2443,7 +2514,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Turkey / Greece",
+        "origin":  "Imported",
         "color_family":  "Pure Bright White",
         "vein_style":  "Ultra-Clean Minimal",
         "available_thickness":  [
@@ -2469,7 +2540,8 @@
         "scene_images":  [
                              "/images/scenes/bianco-dolomite-snow-white-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-MB-009",
@@ -2478,7 +2550,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Greece / Turkey",
+        "origin":  "Imported",
         "color_family":  "Luminous Pure White",
         "vein_style":  "Subtle Translucent",
         "available_thickness":  [
@@ -2504,7 +2576,8 @@
         "scene_images":  [
                              "/images/scenes/royal-white-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-MB-010",
@@ -2513,7 +2586,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy / Greece",
+        "origin":  "Imported",
         "color_family":  "Icy White / Soft Silver",
         "vein_style":  "Crystalline Soft",
         "available_thickness":  [
@@ -2539,7 +2612,8 @@
         "scene_images":  [
                              "/images/scenes/ice-statuario-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-011",
@@ -2548,7 +2622,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Greece / Vietnam",
+        "origin":  "Imported",
         "color_family":  "Pure Sugar White",
         "vein_style":  "Uniform Crystalline",
         "available_thickness":  [
@@ -2574,7 +2648,8 @@
         "scene_images":  [
                              "/images/scenes/thassos-crystal-white-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-MB-012",
@@ -2609,7 +2684,8 @@
         "scene_images":  [
                              "/images/scenes/evening-cloud-white-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-013",
@@ -2618,7 +2694,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Cool Silver-Warm Grey",
         "vein_style":  "Cloudy Breccia",
         "available_thickness":  [
@@ -2644,7 +2720,8 @@
         "scene_images":  [
                              "/images/scenes/tundra-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-014",
@@ -2653,7 +2730,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Charcoal Grey / White",
         "vein_style":  "Fine Web Veining",
         "available_thickness":  [
@@ -2679,7 +2756,8 @@
         "scene_images":  [
                              "/images/scenes/hermes-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-015",
@@ -2688,7 +2766,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Slate Blue-Grey",
         "vein_style":  "Soft White Veins",
         "available_thickness":  [
@@ -2714,7 +2792,8 @@
         "scene_images":  [
                              "/images/scenes/hermes-blue-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-MB-016",
@@ -2723,7 +2802,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey / Iran",
+        "origin":  "Imported",
         "color_family":  "Warm Stone Grey",
         "vein_style":  "Natural Cloud",
         "available_thickness":  [
@@ -2749,7 +2828,8 @@
         "scene_images":  [
                              "/images/scenes/castle-grey-bruce-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-017",
@@ -2758,7 +2838,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Modern Mid-Grey",
         "vein_style":  "Clean Fine Veins",
         "available_thickness":  [
@@ -2784,7 +2864,8 @@
         "scene_images":  [
                              "/images/scenes/gordon-grey-blancpain-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-018",
@@ -2793,7 +2874,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey / Italy",
+        "origin":  "Imported",
         "color_family":  "Deep Architectural Grey",
         "vein_style":  "Fine White Lightning",
         "available_thickness":  [
@@ -2819,16 +2900,17 @@
         "scene_images":  [
                              "/images/scenes/starlight-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-019",
         "slug":  "calacatta-grey-turkish-quarry",
-        "name":  "Calacatta Grey (Turkish Quarry)",
+        "name":  "Super White",
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Grey / White Flow",
         "vein_style":  "Bold Calacatta",
         "available_thickness":  [
@@ -2854,7 +2936,8 @@
         "scene_images":  [
                              "/images/scenes/calacatta-grey-turkish-quarry-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-020",
@@ -2863,7 +2946,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey / Italy",
+        "origin":  "Imported",
         "color_family":  "Warm Greige / Taupe",
         "vein_style":  "Delicate Organic",
         "available_thickness":  [
@@ -2889,7 +2972,8 @@
         "scene_images":  [
                              "/images/scenes/sicily-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-021",
@@ -2898,7 +2982,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Clean Neutral Grey",
         "vein_style":  "Subtle Lightning",
         "available_thickness":  [
@@ -2924,7 +3008,8 @@
         "scene_images":  [
                              "/images/scenes/modern-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-022",
@@ -2933,7 +3018,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey / Cyprus",
+        "origin":  "Imported",
         "color_family":  "Ash Grey / Warm Undertone",
         "vein_style":  "Natural Cloud",
         "available_thickness":  [
@@ -2959,7 +3044,8 @@
         "scene_images":  [
                              "/images/scenes/cyprus-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-023",
@@ -2994,7 +3080,8 @@
         "scene_images":  [
                              "/images/scenes/windsor-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-024",
@@ -3003,7 +3090,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Belgium / Europe",
+        "origin":  "Imported",
         "color_family":  "Deep Slate / Charcoal",
         "vein_style":  "Architectural Matte",
         "available_thickness":  [
@@ -3029,7 +3116,8 @@
         "scene_images":  [
                              "/images/scenes/cezanne-grey-belgian-blue-black-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-MB-025",
@@ -3038,7 +3126,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Silver Grey",
         "vein_style":  "Soft Organic",
         "available_thickness":  [
@@ -3064,7 +3152,8 @@
         "scene_images":  [
                              "/images/scenes/ottoman-grey-english-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-026",
@@ -3073,7 +3162,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Cool Silver / Blue-Grey",
         "vein_style":  "Flowing Movement",
         "available_thickness":  [
@@ -3099,7 +3188,8 @@
         "scene_images":  [
                              "/images/scenes/italian-silver-grey-rhine-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-MB-027",
@@ -3134,7 +3224,8 @@
         "scene_images":  [
                              "/images/scenes/pena-deep-blue-grey-bruno-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-MB-028",
@@ -3143,7 +3234,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Soft Misty Grey",
         "vein_style":  "Cloudy Subtle",
         "available_thickness":  [
@@ -3169,7 +3260,8 @@
         "scene_images":  [
                              "/images/scenes/moonlight-cloud-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-029",
@@ -3178,7 +3270,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Italy / Turkey",
+        "origin":  "Imported",
         "color_family":  "Moonlit Silver-Grey",
         "vein_style":  "Soft Flowing",
         "available_thickness":  [
@@ -3204,7 +3296,8 @@
         "scene_images":  [
                              "/images/scenes/luna-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-030",
@@ -3239,7 +3332,8 @@
         "scene_images":  [
                              "/images/scenes/babylon-nepal-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-032",
@@ -3248,7 +3342,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Spain",
+        "origin":  "Imported",
         "color_family":  "Warm Cream Beige",
         "vein_style":  "Soft Fine Veins",
         "available_thickness":  [
@@ -3274,7 +3368,8 @@
         "scene_images":  [
                              "/images/scenes/crema-marfil-spanish-beige-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-033",
@@ -3283,7 +3378,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Ivory Cream",
         "vein_style":  "Uniform Silky",
         "available_thickness":  [
@@ -3309,7 +3404,8 @@
         "scene_images":  [
                              "/images/scenes/moonlight-beige-turkish-cream-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-034",
@@ -3318,7 +3414,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Iran",
+        "origin":  "Imported",
         "color_family":  "Rich Warm Cream",
         "vein_style":  "Fine Translucent",
         "available_thickness":  [
@@ -3344,7 +3440,8 @@
         "scene_images":  [
                              "/images/scenes/royal-botticino-sha-ana-beige-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-035",
@@ -3353,7 +3450,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey / Italy",
+        "origin":  "Imported",
         "color_family":  "Warm Champagne Beige",
         "vein_style":  "Soft Organic",
         "available_thickness":  [
@@ -3379,7 +3476,8 @@
         "scene_images":  [
                              "/images/scenes/imperial-cream-beige-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-036",
@@ -3388,7 +3486,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Warm Sand / Golden Cream",
         "vein_style":  "Natural Cloud",
         "available_thickness":  [
@@ -3414,7 +3512,8 @@
         "scene_images":  [
                              "/images/scenes/italian-botticino-daocheng-beige-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-037",
@@ -3449,7 +3548,8 @@
         "scene_images":  [
                              "/images/scenes/monet-beige-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-038",
@@ -3458,7 +3558,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy / Turkey",
+        "origin":  "Imported",
         "color_family":  "Rich Cocoa / Grey-Brown",
         "vein_style":  "Sweeping Wave",
         "available_thickness":  [
@@ -3484,7 +3584,8 @@
         "scene_images":  [
                              "/images/scenes/venetian-brown-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-MB-039",
@@ -3519,7 +3620,8 @@
         "scene_images":  [
                              "/images/scenes/versace-brown-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-MB-040",
@@ -3528,7 +3630,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "France / Spain",
+        "origin":  "Imported",
         "color_family":  "Dark Espresso / Crisp Gold-White",
         "vein_style":  "Linear Lightning",
         "available_thickness":  [
@@ -3554,7 +3656,8 @@
         "scene_images":  [
                              "/images/scenes/noir-st-laurent-emperador-bronze-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-MB-041",
@@ -3589,7 +3692,8 @@
         "scene_images":  [
                              "/images/scenes/nero-portoro-style-taigu-black-gold-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-MB-042",
@@ -3598,7 +3702,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Portugal / Italy",
+        "origin":  "Imported",
         "color_family":  "Soft Blush Pink / Ivory",
         "vein_style":  "Delicate Organic",
         "available_thickness":  [
@@ -3624,7 +3728,8 @@
         "scene_images":  [
                              "/images/scenes/chanel-rose-blush-pink-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-MB-043",
@@ -3633,7 +3738,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Turkey / Italy",
+        "origin":  "Imported",
         "color_family":  "Deep Wine Burgundy / White",
         "vein_style":  "Striking White Veins",
         "available_thickness":  [
@@ -3659,7 +3764,8 @@
         "scene_images":  [
                              "/images/scenes/rosso-levanto-burgundy-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-MB-044",
@@ -3668,7 +3774,7 @@
         "category":  "Marble",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Italy / Turkey",
+        "origin":  "Imported",
         "color_family":  "Cream / Violet / Sage-Gold",
         "vein_style":  "Painterly Breccia",
         "available_thickness":  [
@@ -3694,7 +3800,8 @@
         "scene_images":  [
                              "/images/scenes/ferragamo-monet-garden-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Purple \u0026 Multi"
     },
     {
         "sku":  "MC-MB-045",
@@ -3729,7 +3836,8 @@
         "scene_images":  [
                              "/images/scenes/camellia-landscape-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-046",
@@ -3738,7 +3846,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "China / Imported",
+        "origin":  "China",
         "color_family":  "Warm Charcoal / Wood Taupe",
         "vein_style":  "Straight Wood-Grain",
         "available_thickness":  [
@@ -3764,7 +3872,8 @@
         "scene_images":  [
                              "/images/scenes/antique-wood-grain-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-LS-016",
@@ -3773,7 +3882,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Italy / China",
+        "origin":  "Imported",
         "color_family":  "Warm Ivory / Silver Taupe",
         "vein_style":  "Vein-Cut Travertine",
         "available_thickness":  [
@@ -3799,7 +3908,8 @@
         "scene_images":  [
                              "/images/scenes/super-white-travertine-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-048",
@@ -3808,7 +3918,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy / Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm White / Steel Blue-Gold",
         "vein_style":  "Linear Flowing",
         "available_thickness":  [
@@ -3834,7 +3944,8 @@
         "scene_images":  [
                              "/images/scenes/italian-gold-blue-sand-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-MB-049",
@@ -3843,7 +3954,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Spain / Imported",
+        "origin":  "Imported",
         "color_family":  "Rich Forest \u0026 Mint Green",
         "vein_style":  "Organic Veining",
         "available_thickness":  [
@@ -3869,7 +3980,8 @@
         "scene_images":  [
                              "/images/scenes/verde-ming-royal-emerald-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-MB-050",
@@ -3878,7 +3990,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Spain / China",
+        "origin":  "Imported",
         "color_family":  "Jet Black / Crisp White",
         "vein_style":  "Classic Lightning",
         "available_thickness":  [
@@ -3904,7 +4016,8 @@
         "scene_images":  [
                              "/images/scenes/nero-marquina-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-MB-051",
@@ -3913,7 +4026,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Dove Grey",
         "vein_style":  "Soft Organic",
         "available_thickness":  [
@@ -3939,7 +4052,8 @@
         "scene_images":  [
                              "/images/scenes/wyndham-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-052",
@@ -3948,7 +4062,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey / Italy",
+        "origin":  "Imported",
         "color_family":  "Refined Warm Grey",
         "vein_style":  "Delicate White Veins",
         "available_thickness":  [
@@ -3974,7 +4088,8 @@
         "scene_images":  [
                              "/images/scenes/cartier-grey-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-053",
@@ -3983,7 +4098,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "China / Turkey",
+        "origin":  "China",
         "color_family":  "Uniform Matte Grey",
         "vein_style":  "Fine Architectural",
         "available_thickness":  [
@@ -4009,7 +4124,8 @@
         "scene_images":  [
                              "/images/scenes/cinderella-caesar-grey-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-054",
@@ -4044,7 +4160,8 @@
         "scene_images":  [
                              "/images/scenes/silver-dragon-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-MB-055",
@@ -4053,7 +4170,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Warm White / Rich Gold Veins",
         "vein_style":  "Bold Calacatta",
         "available_thickness":  [
@@ -4079,7 +4196,8 @@
         "scene_images":  [
                              "/images/scenes/calacatta-gold-marble-bath.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-QZ-018",
@@ -4088,7 +4206,7 @@
         "category":  "Natural Quartzite",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Warm Pearl / Soft Sage-Grey",
         "vein_style":  "Fluid Quartzite",
         "available_thickness":  [
@@ -4114,7 +4232,8 @@
         "scene_images":  [
                              "/images/scenes/perla-venata-sea-pearl-quartzite-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-LX-036",
@@ -4123,7 +4242,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil / Italy",
+        "origin":  "Imported",
         "color_family":  "Sage Emerald / Ivory",
         "vein_style":  "Artistic Flowing",
         "available_thickness":  [
@@ -4149,7 +4268,8 @@
         "scene_images":  [
                              "/images/scenes/fendi-green-luxury-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-LX-037",
@@ -4158,7 +4278,7 @@
         "category":  "Luxury Stone",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Brazil",
+        "origin":  "Imported",
         "color_family":  "Lagoon Blue / Warm White",
         "vein_style":  "Oceanic Wave",
         "available_thickness":  [
@@ -4184,7 +4304,8 @@
         "scene_images":  [
                              "/images/scenes/maldives-blue-fendi-blue-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Blue"
     },
     {
         "sku":  "MC-OX-013",
@@ -4193,7 +4314,7 @@
         "category":  "Onyx \u0026 Backlit",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Iran / Turkey",
+        "origin":  "Imported",
         "color_family":  "Honey Amber / Ivory / Rose",
         "vein_style":  "Layered Banded Onyx",
         "available_thickness":  [
@@ -4211,12 +4332,12 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/rainbow-onyx-backlit-slab.png",
+        "slab_image":  "/images/slabs/rainbow-onyx-backlit-slab.jpg",
         "scene_images":  [
-                             "/images/scenes/rainbow-onyx-backlit-slab-kitchen.png",
-                             "/images/scenes/rainbow-onyx-backlit-slab-wall.png"
+                             "/images/scenes/rainbow-onyx-backlit-slab-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-LS-001",
@@ -4225,7 +4346,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Portugal",
+        "origin":  "Imported",
         "color_family":  "Warm Ivory Sand",
         "vein_style":  "Fine Architectural Grain",
         "available_thickness":  [
@@ -4251,7 +4372,8 @@
         "scene_images":  [
                              "/images/scenes/moleanos-white-sand-limestone-wall.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-002",
@@ -4260,7 +4382,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Portugal",
+        "origin":  "Imported",
         "color_family":  "Warm Cream Beige",
         "vein_style":  "Classic Linear Limestone",
         "available_thickness":  [
@@ -4286,7 +4408,8 @@
         "scene_images":  [
                              "/images/scenes/moca-cream-portuguese-beige-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-003",
@@ -4295,7 +4418,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Portugal / France",
+        "origin":  "Imported",
         "color_family":  "Warm Sand Greige",
         "vein_style":  "Matte Fine-Sand Limestone",
         "available_thickness":  [
@@ -4321,7 +4444,8 @@
         "scene_images":  [
                              "/images/scenes/thyme-california-grey-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-004",
@@ -4330,7 +4454,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Bulgaria",
+        "origin":  "Imported",
         "color_family":  "Warm Honey Cream",
         "vein_style":  "Uniform Architectural",
         "available_thickness":  [
@@ -4356,7 +4480,8 @@
         "scene_images":  [
                              "/images/scenes/vratza-limestone-bulgarian-beige-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-005",
@@ -4365,7 +4490,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "France / Portugal",
+        "origin":  "Imported",
         "color_family":  "Warm Cream / Taupe",
         "vein_style":  "Straight Wood-Vein",
         "available_thickness":  [
@@ -4391,7 +4516,8 @@
         "scene_images":  [
                              "/images/scenes/paris-french-wood-vein-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-006",
@@ -4400,7 +4526,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Germany / Portugal",
+        "origin":  "Imported",
         "color_family":  "Golden Sand Beige",
         "vein_style":  "Subtle Fossil Limestone",
         "available_thickness":  [
@@ -4426,7 +4552,8 @@
         "scene_images":  [
                              "/images/scenes/jura-super-beige-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-LS-007",
@@ -4435,7 +4562,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Angola / Imported",
+        "origin":  "Imported",
         "color_family":  "Warm Creamy Beige",
         "vein_style":  "Clean Fine-Grain",
         "available_thickness":  [
@@ -4461,7 +4588,8 @@
         "scene_images":  [
                              "/images/scenes/angola-beige-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-008",
@@ -4470,7 +4598,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Portugal",
+        "origin":  "Imported",
         "color_family":  "Warm Taupe Grey / Gold",
         "vein_style":  "Linear Moca Vein",
         "available_thickness":  [
@@ -4496,7 +4624,8 @@
         "scene_images":  [
                              "/images/scenes/moca-grey-gold-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-LS-009",
@@ -4505,7 +4634,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Portugal / Spain",
+        "origin":  "Imported",
         "color_family":  "Warm Desert Sand",
         "vein_style":  "Sweeping Dune Wave",
         "available_thickness":  [
@@ -4531,7 +4660,8 @@
         "scene_images":  [
                              "/images/scenes/desert-wind-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-010",
@@ -4540,7 +4670,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Cool Ash Grey",
         "vein_style":  "Natural Fossil Terrazzo",
         "available_thickness":  [
@@ -4566,7 +4696,8 @@
         "scene_images":  [
                              "/images/scenes/italian-fossil-grey-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-011",
@@ -4601,7 +4732,8 @@
         "scene_images":  [
                              "/images/scenes/silk-moca-wood-limestone-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-012",
@@ -4610,7 +4742,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Imported / China",
+        "origin":  "China",
         "color_family":  "Charcoal Basalt Grey",
         "vein_style":  "Natural Porous Lava",
         "available_thickness":  [
@@ -4636,7 +4768,8 @@
         "scene_images":  [
                              "/images/scenes/volcanic-lava-travertine-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-MB-056",
@@ -4645,7 +4778,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Spain",
+        "origin":  "Imported",
         "color_family":  "Rich Espresso Brown",
         "vein_style":  "Fine Web Veining",
         "available_thickness":  [
@@ -4671,7 +4804,8 @@
         "scene_images":  [
                              "/images/scenes/dark-emperador-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-MB-057",
@@ -4680,7 +4814,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Spain / Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Hazel Brown",
         "vein_style":  "Delicate Web Veining",
         "available_thickness":  [
@@ -4706,7 +4840,8 @@
         "scene_images":  [
                              "/images/scenes/light-emperador-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     },
     {
         "sku":  "MC-MB-058",
@@ -4741,7 +4876,8 @@
         "scene_images":  [
                              "/images/scenes/guangxi-white-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-MB-059",
@@ -4750,7 +4886,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "North Macedonia",
+        "origin":  "Imported",
         "color_family":  "Pure Luminous White",
         "vein_style":  "Fine Uniform Dolomite",
         "available_thickness":  [
@@ -4776,7 +4912,8 @@
         "scene_images":  [
                              "/images/scenes/bianco-sivec-yugoslavia-white-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "White"
     },
     {
         "sku":  "MC-LS-013",
@@ -4785,7 +4922,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Warm Ivory Cream",
         "vein_style":  "Classic Vein-Cut Travertine",
         "available_thickness":  [
@@ -4811,7 +4948,8 @@
         "scene_images":  [
                              "/images/scenes/roman-classic-travertine-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-LS-014",
@@ -4820,7 +4958,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Iran",
+        "origin":  "Imported",
         "color_family":  "Terracotta Red / Cream",
         "vein_style":  "Bold Vein-Cut Travertine",
         "available_thickness":  [
@@ -4846,7 +4984,8 @@
         "scene_images":  [
                              "/images/scenes/rosso-persiano-red-travertine-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Pink \u0026 Red"
     },
     {
         "sku":  "MC-LS-015",
@@ -4855,7 +4994,7 @@
         "category":  "Limestone \u0026 Travertine",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Italy / Iran",
+        "origin":  "Imported",
         "color_family":  "Silver Taupe / Warm Grey",
         "vein_style":  "Linear Vein-Cut Travertine",
         "available_thickness":  [
@@ -4881,7 +5020,8 @@
         "scene_images":  [
                              "/images/scenes/silver-grey-travertine-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-060",
@@ -4890,7 +5030,7 @@
         "category":  "Marble",
         "price_stars":  4,
         "price_symbol":  "★★★★",
-        "origin":  "Italy / Imported",
+        "origin":  "Imported",
         "color_family":  "Jet Black / Rich Gold",
         "vein_style":  "Dramatic Gold Web",
         "available_thickness":  [
@@ -4916,7 +5056,8 @@
         "scene_images":  [
                              "/images/scenes/nero-portoro-black-gold-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-MB-061",
@@ -4925,7 +5066,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Tunisia / Italy",
+        "origin":  "Imported",
         "color_family":  "Matte Black / Crisp Gold-White",
         "vein_style":  "Linear Geometric",
         "available_thickness":  [
@@ -4951,7 +5092,8 @@
         "scene_images":  [
                              "/images/scenes/sahara-noir-laurent-black-gold-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Black"
     },
     {
         "sku":  "MC-MB-062",
@@ -4960,7 +5102,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "India",
+        "origin":  "Imported",
         "color_family":  "Deep Forest Emerald",
         "vein_style":  "Rich Botanical Web",
         "available_thickness":  [
@@ -4986,7 +5128,8 @@
         "scene_images":  [
                              "/images/scenes/verde-guatemala-indian-green-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-MB-063",
@@ -4995,7 +5138,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Deep Emerald / Crisp White",
         "vein_style":  "Dramatic Breccia",
         "available_thickness":  [
@@ -5021,7 +5164,8 @@
         "scene_images":  [
                              "/images/scenes/verde-alpi-prada-green-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Green"
     },
     {
         "sku":  "MC-MB-064",
@@ -5030,7 +5174,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Turkey",
+        "origin":  "Imported",
         "color_family":  "Warm Cream Beige",
         "vein_style":  "Soft Cloudy Classic",
         "available_thickness":  [
@@ -5056,7 +5200,8 @@
         "scene_images":  [
                              "/images/scenes/ottoman-beige-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-065",
@@ -5065,7 +5210,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Oman",
+        "origin":  "Imported",
         "color_family":  "Warm Golden Cream",
         "vein_style":  "Subtle Flowing",
         "available_thickness":  [
@@ -5091,7 +5236,8 @@
         "scene_images":  [
                              "/images/scenes/oman-beige-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-066",
@@ -5100,7 +5246,7 @@
         "category":  "Marble",
         "price_stars":  1,
         "price_symbol":  "★",
-        "origin":  "Egypt",
+        "origin":  "Imported",
         "color_family":  "Warm Sand Cream",
         "vein_style":  "Uniform Classic",
         "available_thickness":  [
@@ -5126,7 +5272,8 @@
         "scene_images":  [
                              "/images/scenes/galala-beige-egyptian-cream-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Beige \u0026 Cream"
     },
     {
         "sku":  "MC-MB-067",
@@ -5135,7 +5282,7 @@
         "category":  "Marble",
         "price_stars":  3,
         "price_symbol":  "★★★",
-        "origin":  "Italy",
+        "origin":  "Imported",
         "color_family":  "Pure White / Dramatic Grey",
         "vein_style":  "Bold Breccia Cloud",
         "available_thickness":  [
@@ -5161,7 +5308,8 @@
         "scene_images":  [
                              "/images/scenes/arabescato-corchia-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Grey"
     },
     {
         "sku":  "MC-MB-068",
@@ -5170,7 +5318,7 @@
         "category":  "Marble",
         "price_stars":  2,
         "price_symbol":  "★★",
-        "origin":  "Greece",
+        "origin":  "Imported",
         "color_family":  "Crisp White / Golden Web",
         "vein_style":  "Fine Spider Veining",
         "available_thickness":  [
@@ -5196,6 +5344,7 @@
         "scene_images":  [
                              "/images/scenes/gold-spider-marble-scene.jpg"
                          ],
-        "image_status":  "ready"
+        "image_status":  "ready",
+        "color_group":  "Gold \u0026 Brown"
     }
 ]
