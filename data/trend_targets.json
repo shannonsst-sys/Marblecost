@@ -1,0 +1,179 @@
+{
+  "updated_at": "2026-12-03",
+  "market_focus": ["US", "UK", "EU", "Australia", "Middle East"],
+  "selection_rules": [
+    "High repeatability: prioritize varieties stocked by multiple suppliers on StoneCat for reliable supply",
+    "Clean, cohesive slab face: avoid heavy cracks, patchy discoloration, or messy filler lines",
+    "Overseas aesthetic fit: warm neutrals, expressive veining, bookmatch potential, honed/leathered-friendly"
+  ],
+  "categories": {
+    "Natural Quartzite": [
+      {
+        "target_id": "T-QZ-01",
+        "en_name": "Taj Mahal Quartzite",
+        "shicai_keywords": ["泰姬陵", "泰姬陵石英石", "白玉兰石英"],
+        "price_stars": 3,
+        "repeatability": "Very High (Top Overseas Bestseller)",
+        "color_tone": "Warm Ivory / Champagne Gold",
+        "slab_criteria": "Creamy warm background with soft flowing gold/taupe veins, minimal dark spots"
+      },
+      {
+        "target_id": "T-QZ-02",
+        "en_name": "Perla Venata / Mont Blanc Quartzite",
+        "shicai_keywords": ["勃朗峰", "佩拉维纳塔", "白雪公主石英"],
+        "price_stars": 3,
+        "repeatability": "High",
+        "color_tone": "Warm White / Soft Greige",
+        "slab_criteria": "Clean milky white base with delicate grey-gold linear movement"
+      },
+      {
+        "target_id": "T-QZ-03",
+        "en_name": "Cristallo Quartzite (Translucent)",
+        "shicai_keywords": ["冰玉", "水晶奢石", "白水晶", "透光水晶"],
+        "price_stars": 4,
+        "repeatability": "High",
+        "color_tone": "Crystalline White / Gold Veins",
+        "slab_criteria": "High translucency (backlit capable), crisp crystalline structure, subtle gold/grey veining"
+      },
+      {
+        "target_id": "T-QZ-04",
+        "en_name": "Infinity White / Super White Quartzite",
+        "shicai_keywords": ["鱼肚灰", "超级白", "雪山银狐"],
+        "price_stars": 3,
+        "repeatability": "Very High",
+        "color_tone": "Cool White / Silver Grey",
+        "slab_criteria": "Dramatic diagonal grey-white marbling, clean high-contrast veining"
+      },
+      {
+        "target_id": "T-QZ-05",
+        "en_name": "Botanic / Emerald Green Quartzite",
+        "shicai_keywords": ["绿野仙踪", "祖母绿", "冷翡翠", "亚马逊绿"],
+        "price_stars": 4,
+        "repeatability": "High",
+        "color_tone": "Emerald / Forest Green / Gold",
+        "slab_criteria": "Rich translucent emerald-jade tone with organic white/gold mineral flow"
+      },
+      {
+        "target_id": "T-QZ-06",
+        "en_name": "Ocean Blue / Azul Macaubas Style Quartzite",
+        "shicai_keywords": ["蓝翡翠", "蓝金沙", "宝蓝石英", "景泰蓝"],
+        "price_stars": 4,
+        "repeatability": "Medium-High",
+        "color_tone": "Ocean Blue / Grey / Gold",
+        "slab_criteria": "Fluid ocean-wave movement without muddy dark patches"
+      }
+    ],
+    "Luxury Stone": [
+      {
+        "target_id": "T-LX-01",
+        "en_name": "Patagonia Luxury Stone",
+        "shicai_keywords": ["潘多拉", "潘多拉奢石", "白潘多拉"],
+        "price_stars": 4,
+        "repeatability": "Very High (Core Luxury Staple)",
+        "color_tone": "Cream / Translucent Quartz / Black-Gold",
+        "slab_criteria": "Balanced translucent crystal patches with crisp black/amber mineral accents (not overly cluttered)"
+      },
+      {
+        "target_id": "T-LX-02",
+        "en_name": "Calacatta Viola (Breccia Vagli)",
+        "shicai_keywords": ["宝格丽", "紫罗红", "卡拉卡塔紫"],
+        "price_stars": 4,
+        "repeatability": "Very High (Top Designer Trend)",
+        "color_tone": "Creamy White / Deep Burgundy-Plum",
+        "slab_criteria": "Large clean white breccia islands framed by rich wine/burgundy veining, strong bookmatch appeal"
+      },
+      {
+        "target_id": "T-LX-03",
+        "en_name": "Tiffany / Amazonite Luxury Stone",
+        "shicai_keywords": ["蒂芙尼", "亚马逊绿奢石", "孔雀绿"],
+        "price_stars": 5,
+        "repeatability": "Medium-High",
+        "color_tone": "Turquoise / Tiffany Blue / White",
+        "slab_criteria": "Vibrant turquoise crystal clarity with clean white quartz transitions"
+      },
+      {
+        "target_id": "T-LX-04",
+        "en_name": "Blue Roma / Imperial Gold Luxury",
+        "shicai_keywords": ["蓝色罗马", "蓝罗马", "流金岁月"],
+        "price_stars": 4,
+        "repeatability": "High",
+        "color_tone": "Steel Blue-Grey / Copper-Gold Veins",
+        "slab_criteria": "Striking metallic gold/copper veining cutting across cool blue-grey base"
+      },
+      {
+        "target_id": "T-LX-05",
+        "en_name": "Snow Mountain Blue / Blue Onyx Luxury",
+        "shicai_keywords": ["雪山蓝", "雪山飞狐", "蓝玉"],
+        "price_stars": 5,
+        "repeatability": "Medium-High",
+        "color_tone": "Ice Blue / White / Translucent",
+        "slab_criteria": "Backlit-ready clarity, serene flowing icy veins"
+      },
+      {
+        "target_id": "T-LX-06",
+        "en_name": "Prada Green / Verde Alpi Luxury",
+        "shicai_keywords": ["普拉达绿", "意大利绿", "蛇纹绿"],
+        "price_stars": 3,
+        "repeatability": "Very High",
+        "color_tone": "Deep Forest Green / Crisp White Veins",
+        "slab_criteria": "Deep saturated green with sharp white web veining, high polish depth"
+      }
+    ],
+    "Marble": [
+      {
+        "target_id": "T-MB-01",
+        "en_name": "Calacatta Gold / Calacatta Borghini",
+        "shicai_keywords": ["鱼肚金", "鱼肚白", "卡拉卡塔金"],
+        "price_stars": 3,
+        "repeatability": "Very High",
+        "color_tone": "Warm White / Soft Gold & Grey Veins",
+        "slab_criteria": "Pure warm white base with bold, artistic gold-taupe veins"
+      },
+      {
+        "target_id": "T-MB-02",
+        "en_name": "Statuario / Arabescato Corchia",
+        "shicai_keywords": ["雪花白", "爵士白", "大花白", "阿拉贝斯卡托"],
+        "price_stars": 3,
+        "repeatability": "Very High",
+        "color_tone": "Pure White / Dramatic Grey Veins",
+        "slab_criteria": "High whiteness, well-distributed expressive grey veins, minimal yellowing"
+      },
+      {
+        "target_id": "T-MB-03",
+        "en_name": "Roman / Silver Travertine",
+        "shicai_keywords": ["罗马洞石", "意大利洞石", "银灰洞石", "米黄洞石"],
+        "price_stars": 2,
+        "repeatability": "Very High (Major Warm-Minimalist Trend)",
+        "color_tone": "Warm Sand / Cream / Silver Taupe",
+        "slab_criteria": "Straight vein-cut (直纹洞石) with clean linear movement, ideal for honed/matte architectural look"
+      },
+      {
+        "target_id": "T-MB-04",
+        "en_name": "Pietra Grey / Bulgari Grey",
+        "shicai_keywords": ["古堡灰", "伊朗灰", "云多拉灰"],
+        "price_stars": 2,
+        "repeatability": "Very High",
+        "color_tone": "Charcoal / Warm Grey / Fine White Veins",
+        "slab_criteria": "Uniform deep grey tone with crisp thin white lightning veins"
+      },
+      {
+        "target_id": "T-MB-05",
+        "en_name": "Breccia Capraia / Rosso Levanto",
+        "shicai_keywords": ["红宝石", "紫罗红大理石", "卡普拉亚"],
+        "price_stars": 3,
+        "repeatability": "Medium-High",
+        "color_tone": "Burgundy / Terracotta / White",
+        "slab_criteria": "Rich wine/terracotta contrast, trending for vanities & boutique hospitality"
+      },
+      {
+        "target_id": "T-MB-06",
+        "en_name": "Carrara White (Select Grade)",
+        "shicai_keywords": ["卡拉拉白", "细花白"],
+        "price_stars": 1,
+        "repeatability": "Very High",
+        "color_tone": "Soft White / Feathery Light Grey",
+        "slab_criteria": "Bright C-grade/CD-grade clean background with soft feathery veining"
+      }
+    ]
+  }
+}

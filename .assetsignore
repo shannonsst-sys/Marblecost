@@ -1,0 +1,8 @@
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+BLOG_PUBLISHING_GUIDE.md
+raw_stones
+data/sources_private.json
+data/trend_targets.json

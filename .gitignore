@@ -1,0 +1,17 @@
+# Dependencies & builds
+node_modules/
+.next/
+out/
+dist/
+.astro/
+.env
+.env.*
+
+# PRIVATE: Supplier traceability & raw StoneCat screenshots (NEVER push to GitHub)
+raw_stones/
+data/sources_private.json
+*.local.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db

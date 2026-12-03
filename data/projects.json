@@ -1,0 +1,68 @@
+[
+  {
+    "id": "PRJ-001",
+    "title": "Milanese Contemporary Residence — Monolithic Kitchen",
+    "location": "Milan, Italy / Private Villa",
+    "scope": "Cut-to-Size Countertops, Waterfall Island & Full-Height Backsplash",
+    "stones_used": ["Calacatta Viola (MC-LX-006)"],
+    "area_sqm": "68 m²",
+    "finish": "Honed & Polished Bookmatch",
+    "image": "public/images/scenes/calacatta-viola-kitchen.jpg",
+    "summary": "Sequential Italian Calacatta Viola blocks selected and dry-laid in our Shuitou fabrication facility for continuous vein-flow across a 4.2-meter monolithic waterfall island and full-height backsplash."
+  },
+  {
+    "id": "PRJ-002",
+    "title": "Manhattan Sky Penthouse — Backlit Feature Wall",
+    "location": "New York, USA / Luxury Penthouse",
+    "scope": "4-Way Bookmatched Backlit Wall & Fireplace Surround",
+    "stones_used": ["Patagonia Quartzite (MC-QZ-003)"],
+    "area_sqm": "92 m²",
+    "finish": "High-Polish Translucent Laminated",
+    "image": "public/images/scenes/patagonia-quartzite-wall.jpg",
+    "summary": "Double-height bookmatched Brazilian Patagonia Quartzite slabs calibrated to 20mm and pre-assembled with structural framing for seamless LED backlighting installation."
+  },
+  {
+    "id": "PRJ-003",
+    "title": "Malibu Coastal Estate — Organic Modern Kitchen",
+    "location": "California, USA / Custom Estate",
+    "scope": "Honed Kitchen Island, Perimeter Counters & Full-Height Slab Wall",
+    "stones_used": ["Taj Mahal Quartzite (MC-QZ-015)"],
+    "area_sqm": "84 m²",
+    "finish": "Satin-Honed (Matte)",
+    "image": "public/images/scenes/taj-mahal-quartzite-kitchen.jpg",
+    "summary": "Warm ivory Taj Mahal Quartzite slabs finished in custom satin-honed texture to eliminate glare and harmonize with rift-cut white oak millwork and unlacquered brass hardware."
+  },
+  {
+    "id": "PRJ-004",
+    "title": "Dubai Five-Star Presidential Spa Suite",
+    "location": "Dubai, UAE / Luxury Hospitality",
+    "scope": "Bookmatched Bathroom Walls, Carved Monolithic Double Vanity & Tub Deck",
+    "stones_used": ["Calacatta Gold Marble (MC-MB-055)"],
+    "area_sqm": "145 m²",
+    "finish": "Mirror Polished & CNC Carved",
+    "image": "public/images/scenes/calacatta-gold-marble-bath.jpg",
+    "summary": "Precision CNC-carved integrated marble sinks and floor-to-ceiling bookmatched Calacatta Gold wall panels, pre-numbered via CAD shop drawings for rapid on-site installation."
+  },
+  {
+    "id": "PRJ-005",
+    "title": "Mallorca Mediterranean Limestone Villa",
+    "location": "Balearic Islands, Spain / Resort Villa",
+    "scope": "Interior Feature Walls, Architectural Fireplace & Honed Flooring",
+    "stones_used": ["Moleanos White Sand Limestone (MC-LS-001)"],
+    "area_sqm": "320 m²",
+    "finish": "Honed Matte & Brushed",
+    "image": "public/images/scenes/moleanos-white-sand-limestone-wall.jpg",
+    "summary": "Fine-grain Portuguese Moleanos White Sand Limestone cut-to-size in large architectural formats (1200×2400mm), delivering serene warm minimalism across living spaces and terraces."
+  },
+  {
+    "id": "PRJ-006",
+    "title": "Mayfair Boutique Hotel — Illuminated Cocktail Lounge",
+    "location": "London, UK / Hospitality Lounge",
+    "scope": "Backlit Gemstone Bar Countertop & Illuminated Bar Front",
+    "stones_used": ["Rose Quartz Backlit Slab (MC-OX-001)"],
+    "area_sqm": "36 m²",
+    "finish": "Polished Translucent Semi-Precious",
+    "image": "public/images/scenes/rose-quartz-backlit-slab-bar.jpg",
+    "summary": "Hand-assembled natural Brazilian Rose Quartz semi-precious slabs reinforced with clear glass backing for uniform warm illumination and commercial-grade bar durability."
+  }
+]
