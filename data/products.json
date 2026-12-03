@@ -2885,12 +2885,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/sicily-grey-marble.png",
+        "slab_image":  "/images/slabs/sicily-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/sicily-grey-marble-kitchen.png",
-                             "/images/scenes/sicily-grey-marble-wall.png"
+                             "/images/scenes/sicily-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-021",
@@ -2921,12 +2920,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/modern-grey-marble.png",
+        "slab_image":  "/images/slabs/modern-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/modern-grey-marble-kitchen.png",
-                             "/images/scenes/modern-grey-marble-wall.png"
+                             "/images/scenes/modern-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-022",
@@ -2957,12 +2955,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/cyprus-grey-marble.png",
+        "slab_image":  "/images/slabs/cyprus-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/cyprus-grey-marble-kitchen.png",
-                             "/images/scenes/cyprus-grey-marble-wall.png"
+                             "/images/scenes/cyprus-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-023",
@@ -2993,12 +2990,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/windsor-grey-marble.png",
+        "slab_image":  "/images/slabs/windsor-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/windsor-grey-marble-kitchen.png",
-                             "/images/scenes/windsor-grey-marble-wall.png"
+                             "/images/scenes/windsor-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-024",
@@ -3029,12 +3025,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/cezanne-grey-belgian-blue-black.png",
+        "slab_image":  "/images/slabs/cezanne-grey-belgian-blue-black.jpg",
         "scene_images":  [
-                             "/images/scenes/cezanne-grey-belgian-blue-black-kitchen.png",
-                             "/images/scenes/cezanne-grey-belgian-blue-black-wall.png"
+                             "/images/scenes/cezanne-grey-belgian-blue-black-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-025",
@@ -3065,12 +3060,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/ottoman-grey-english-grey.png",
+        "slab_image":  "/images/slabs/ottoman-grey-english-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/ottoman-grey-english-grey-kitchen.png",
-                             "/images/scenes/ottoman-grey-english-grey-wall.png"
+                             "/images/scenes/ottoman-grey-english-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-026",
@@ -3101,12 +3095,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/italian-silver-grey-rhine-grey.png",
+        "slab_image":  "/images/slabs/italian-silver-grey-rhine-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/italian-silver-grey-rhine-grey-kitchen.png",
-                             "/images/scenes/italian-silver-grey-rhine-grey-wall.png"
+                             "/images/scenes/italian-silver-grey-rhine-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-027",
@@ -3137,12 +3130,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/pena-deep-blue-grey-bruno-grey.png",
+        "slab_image":  "/images/slabs/pena-deep-blue-grey-bruno-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/pena-deep-blue-grey-bruno-grey-kitchen.png",
-                             "/images/scenes/pena-deep-blue-grey-bruno-grey-wall.png"
+                             "/images/scenes/pena-deep-blue-grey-bruno-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-028",
@@ -3173,12 +3165,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/moonlight-cloud-grey.png",
+        "slab_image":  "/images/slabs/moonlight-cloud-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/moonlight-cloud-grey-kitchen.png",
-                             "/images/scenes/moonlight-cloud-grey-wall.png"
+                             "/images/scenes/moonlight-cloud-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-029",
@@ -3209,12 +3200,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/luna-grey-marble.png",
+        "slab_image":  "/images/slabs/luna-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/luna-grey-marble-kitchen.png",
-                             "/images/scenes/luna-grey-marble-wall.png"
+                             "/images/scenes/luna-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-030",
@@ -3245,12 +3235,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/babylon-nepal-grey.png",
+        "slab_image":  "/images/slabs/babylon-nepal-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/babylon-nepal-grey-kitchen.png",
-                             "/images/scenes/babylon-nepal-grey-wall.png"
+                             "/images/scenes/babylon-nepal-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-032",
@@ -3281,12 +3270,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/crema-marfil-spanish-beige.png",
+        "slab_image":  "/images/slabs/crema-marfil-spanish-beige.jpg",
         "scene_images":  [
-                             "/images/scenes/crema-marfil-spanish-beige-kitchen.png",
-                             "/images/scenes/crema-marfil-spanish-beige-wall.png"
+                             "/images/scenes/crema-marfil-spanish-beige-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-033",
@@ -3352,12 +3340,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/royal-botticino-sha-ana-beige.png",
+        "slab_image":  "/images/slabs/royal-botticino-sha-ana-beige.jpg",
         "scene_images":  [
-                             "/images/scenes/royal-botticino-sha-ana-beige-kitchen.png",
-                             "/images/scenes/royal-botticino-sha-ana-beige-wall.png"
+                             "/images/scenes/royal-botticino-sha-ana-beige-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-035",
@@ -3388,12 +3375,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/imperial-cream-beige.png",
+        "slab_image":  "/images/slabs/imperial-cream-beige.jpg",
         "scene_images":  [
-                             "/images/scenes/imperial-cream-beige-kitchen.png",
-                             "/images/scenes/imperial-cream-beige-wall.png"
+                             "/images/scenes/imperial-cream-beige-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-036",
@@ -3424,12 +3410,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/italian-botticino-daocheng-beige.png",
+        "slab_image":  "/images/slabs/italian-botticino-daocheng-beige.jpg",
         "scene_images":  [
-                             "/images/scenes/italian-botticino-daocheng-beige-kitchen.png",
-                             "/images/scenes/italian-botticino-daocheng-beige-wall.png"
+                             "/images/scenes/italian-botticino-daocheng-beige-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-037",
@@ -3460,12 +3445,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/monet-beige-marble.png",
+        "slab_image":  "/images/slabs/monet-beige-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/monet-beige-marble-kitchen.png",
-                             "/images/scenes/monet-beige-marble-wall.png"
+                             "/images/scenes/monet-beige-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-038",
@@ -3496,12 +3480,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/venetian-brown-marble.png",
+        "slab_image":  "/images/slabs/venetian-brown-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/venetian-brown-marble-kitchen.png",
-                             "/images/scenes/venetian-brown-marble-wall.png"
+                             "/images/scenes/venetian-brown-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-039",
@@ -3532,12 +3515,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/versace-brown-marble.png",
+        "slab_image":  "/images/slabs/versace-brown-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/versace-brown-marble-kitchen.png",
-                             "/images/scenes/versace-brown-marble-wall.png"
+                             "/images/scenes/versace-brown-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-040",
@@ -3568,12 +3550,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/noir-st-laurent-emperador-bronze.png",
+        "slab_image":  "/images/slabs/noir-st-laurent-emperador-bronze.jpg",
         "scene_images":  [
-                             "/images/scenes/noir-st-laurent-emperador-bronze-kitchen.png",
-                             "/images/scenes/noir-st-laurent-emperador-bronze-wall.png"
+                             "/images/scenes/noir-st-laurent-emperador-bronze-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-041",
@@ -3709,12 +3690,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/ferragamo-monet-garden-marble.png",
+        "slab_image":  "/images/slabs/ferragamo-monet-garden-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/ferragamo-monet-garden-marble-kitchen.png",
-                             "/images/scenes/ferragamo-monet-garden-marble-wall.png"
+                             "/images/scenes/ferragamo-monet-garden-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-045",
@@ -3745,12 +3725,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/camellia-landscape-marble.png",
+        "slab_image":  "/images/slabs/camellia-landscape-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/camellia-landscape-marble-kitchen.png",
-                             "/images/scenes/camellia-landscape-marble-wall.png"
+                             "/images/scenes/camellia-landscape-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-046",
@@ -3781,12 +3760,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/antique-wood-grain-marble.png",
+        "slab_image":  "/images/slabs/antique-wood-grain-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/antique-wood-grain-marble-kitchen.png",
-                             "/images/scenes/antique-wood-grain-marble-wall.png"
+                             "/images/scenes/antique-wood-grain-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LS-016",
@@ -3817,12 +3795,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/super-white-travertine.png",
+        "slab_image":  "/images/slabs/super-white-travertine.jpg",
         "scene_images":  [
-                             "/images/scenes/super-white-travertine-wall.png",
-                             "/images/scenes/super-white-travertine-facade.png"
+                             "/images/scenes/super-white-travertine-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-048",
@@ -3853,12 +3830,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/italian-gold-blue-sand.png",
+        "slab_image":  "/images/slabs/italian-gold-blue-sand.jpg",
         "scene_images":  [
-                             "/images/scenes/italian-gold-blue-sand-kitchen.png",
-                             "/images/scenes/italian-gold-blue-sand-wall.png"
+                             "/images/scenes/italian-gold-blue-sand-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-049",
@@ -3889,12 +3865,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/verde-ming-royal-emerald-marble.png",
+        "slab_image":  "/images/slabs/verde-ming-royal-emerald-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/verde-ming-royal-emerald-marble-kitchen.png",
-                             "/images/scenes/verde-ming-royal-emerald-marble-wall.png"
+                             "/images/scenes/verde-ming-royal-emerald-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-050",
@@ -3925,12 +3900,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/nero-marquina-marble.png",
+        "slab_image":  "/images/slabs/nero-marquina-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/nero-marquina-marble-kitchen.png",
-                             "/images/scenes/nero-marquina-marble-wall.png"
+                             "/images/scenes/nero-marquina-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-051",
@@ -3961,12 +3935,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/wyndham-grey-marble.png",
+        "slab_image":  "/images/slabs/wyndham-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/wyndham-grey-marble-kitchen.png",
-                             "/images/scenes/wyndham-grey-marble-wall.png"
+                             "/images/scenes/wyndham-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-052",
@@ -3997,12 +3970,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/cartier-grey-marble.png",
+        "slab_image":  "/images/slabs/cartier-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/cartier-grey-marble-kitchen.png",
-                             "/images/scenes/cartier-grey-marble-wall.png"
+                             "/images/scenes/cartier-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-053",
@@ -4033,12 +4005,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/cinderella-caesar-grey.png",
+        "slab_image":  "/images/slabs/cinderella-caesar-grey.jpg",
         "scene_images":  [
-                             "/images/scenes/cinderella-caesar-grey-kitchen.png",
-                             "/images/scenes/cinderella-caesar-grey-wall.png"
+                             "/images/scenes/cinderella-caesar-grey-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-054",
@@ -4069,12 +4040,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/silver-dragon-marble.png",
+        "slab_image":  "/images/slabs/silver-dragon-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/silver-dragon-marble-kitchen.png",
-                             "/images/scenes/silver-dragon-marble-wall.png"
+                             "/images/scenes/silver-dragon-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-055",
