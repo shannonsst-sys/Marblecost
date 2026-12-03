@@ -28,12 +28,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/platinum-diamond-starry-galaxy.png",
+        "slab_image":  "/images/slabs/platinum-diamond-starry-galaxy.jpg",
         "scene_images":  [
-                             "/images/scenes/platinum-diamond-starry-galaxy-kitchen.png",
-                             "/images/scenes/platinum-diamond-starry-galaxy-wall.png"
+                             "/images/scenes/platinum-diamond-starry-galaxy-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-002",
@@ -64,12 +63,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/cosmic-black-black-taurus.png",
+        "slab_image":  "/images/slabs/cosmic-black-black-taurus.jpg",
         "scene_images":  [
-                             "/images/scenes/cosmic-black-black-taurus-kitchen.png",
-                             "/images/scenes/cosmic-black-black-taurus-wall.png"
+                             "/images/scenes/cosmic-black-black-taurus-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-003",
@@ -135,12 +133,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/snow-mountain-orchid.png",
+        "slab_image":  "/images/slabs/snow-mountain-orchid.jpg",
         "scene_images":  [
-                             "/images/scenes/snow-mountain-orchid-kitchen.png",
-                             "/images/scenes/snow-mountain-orchid-wall.png"
+                             "/images/scenes/snow-mountain-orchid-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-002",
@@ -207,12 +204,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/peacock-gold-luxury.png",
+        "slab_image":  "/images/slabs/peacock-gold-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/peacock-gold-luxury-kitchen.png",
-                             "/images/scenes/peacock-gold-luxury-wall.png"
+                             "/images/scenes/peacock-gold-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-004",
@@ -243,12 +239,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/mint-emerald-norwegian-rose-green.png",
+        "slab_image":  "/images/slabs/mint-emerald-norwegian-rose-green.jpg",
         "scene_images":  [
-                             "/images/scenes/mint-emerald-norwegian-rose-green-kitchen.png",
-                             "/images/scenes/mint-emerald-norwegian-rose-green-wall.png"
+                             "/images/scenes/mint-emerald-norwegian-rose-green-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-005",
@@ -279,12 +274,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/noir-grand-antique.png",
+        "slab_image":  "/images/slabs/noir-grand-antique.jpg",
         "scene_images":  [
-                             "/images/scenes/noir-grand-antique-kitchen.png",
-                             "/images/scenes/noir-grand-antique-wall.png"
+                             "/images/scenes/noir-grand-antique-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-006",
@@ -350,12 +344,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/calacatta-viola-rose-smoky-pink.png",
+        "slab_image":  "/images/slabs/calacatta-viola-rose-smoky-pink.jpg",
         "scene_images":  [
-                             "/images/scenes/calacatta-viola-rose-smoky-pink-kitchen.png",
-                             "/images/scenes/calacatta-viola-rose-smoky-pink-wall.png"
+                             "/images/scenes/calacatta-viola-rose-smoky-pink-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-008",
@@ -422,12 +415,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/bulgari-emerald-luxury.png",
+        "slab_image":  "/images/slabs/bulgari-emerald-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/bulgari-emerald-luxury-kitchen.png",
-                             "/images/scenes/bulgari-emerald-luxury-wall.png"
+                             "/images/scenes/bulgari-emerald-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-010",
@@ -602,12 +594,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/century-black-gold-prada-gold.png",
+        "slab_image":  "/images/slabs/century-black-gold-prada-gold.jpg",
         "scene_images":  [
-                             "/images/scenes/century-black-gold-prada-gold-kitchen.png",
-                             "/images/scenes/century-black-gold-prada-gold-wall.png"
+                             "/images/scenes/century-black-gold-prada-gold-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-012",
@@ -818,12 +809,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/como-green-luxury.png",
+        "slab_image":  "/images/slabs/como-green-luxury.jpg",
         "scene_images":  [
-                             "/images/scenes/como-green-luxury-kitchen.png",
-                             "/images/scenes/como-green-luxury-wall.png"
+                             "/images/scenes/como-green-luxury-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-009",
@@ -926,12 +916,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/starry-road-dior-emerald.png",
+        "slab_image":  "/images/slabs/starry-road-dior-emerald.jpg",
         "scene_images":  [
-                             "/images/scenes/starry-road-dior-emerald-kitchen.png",
-                             "/images/scenes/starry-road-dior-emerald-wall.png"
+                             "/images/scenes/starry-road-dior-emerald-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LX-016",
@@ -998,12 +987,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/cristallo-white-translucent-quartzite.png",
+        "slab_image":  "/images/slabs/cristallo-white-translucent-quartzite.jpg",
         "scene_images":  [
-                             "/images/scenes/cristallo-white-translucent-quartzite-kitchen.png",
-                             "/images/scenes/cristallo-white-translucent-quartzite-wall.png"
+                             "/images/scenes/cristallo-white-translucent-quartzite-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-QZ-013",
@@ -1924,12 +1912,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  true,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/green-fluorite-backlit-gem-slab.png",
+        "slab_image":  "/images/slabs/green-fluorite-backlit-gem-slab.jpg",
         "scene_images":  [
-                             "/images/scenes/green-fluorite-backlit-gem-slab-kitchen.png",
-                             "/images/scenes/green-fluorite-backlit-gem-slab-wall.png"
+                             "/images/scenes/green-fluorite-backlit-gem-slab-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-OX-003",
@@ -2280,12 +2267,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/calacatta-white-marble.png",
+        "slab_image":  "/images/slabs/calacatta-white-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/calacatta-white-marble-kitchen.png",
-                             "/images/scenes/calacatta-white-marble-wall.png"
+                             "/images/scenes/calacatta-white-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-002",
@@ -2316,12 +2302,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/fendi-white-calacatta-borghini.png",
+        "slab_image":  "/images/slabs/fendi-white-calacatta-borghini.jpg",
         "scene_images":  [
-                             "/images/scenes/fendi-white-calacatta-borghini-kitchen.png",
-                             "/images/scenes/fendi-white-calacatta-borghini-wall.png"
+                             "/images/scenes/fendi-white-calacatta-borghini-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-003",
@@ -2352,12 +2337,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/statuario-white-marble.png",
+        "slab_image":  "/images/slabs/statuario-white-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/statuario-white-marble-kitchen.png",
-                             "/images/scenes/statuario-white-marble-wall.png"
+                             "/images/scenes/statuario-white-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-004",
@@ -2388,12 +2372,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/arabescato-picasso-marble.png",
+        "slab_image":  "/images/slabs/arabescato-picasso-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/arabescato-picasso-marble-kitchen.png",
-                             "/images/scenes/arabescato-picasso-marble-wall.png"
+                             "/images/scenes/arabescato-picasso-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-005",
@@ -2424,12 +2407,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/carrara-white-bianco-carrara.png",
+        "slab_image":  "/images/slabs/carrara-white-bianco-carrara.jpg",
         "scene_images":  [
-                             "/images/scenes/carrara-white-bianco-carrara-kitchen.png",
-                             "/images/scenes/carrara-white-bianco-carrara-wall.png"
+                             "/images/scenes/carrara-white-bianco-carrara-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-006",
@@ -2568,12 +2550,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/royal-white-marble.png",
+        "slab_image":  "/images/slabs/royal-white-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/royal-white-marble-kitchen.png",
-                             "/images/scenes/royal-white-marble-wall.png"
+                             "/images/scenes/royal-white-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-010",
@@ -2712,12 +2693,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/tundra-grey-marble.png",
+        "slab_image":  "/images/slabs/tundra-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/tundra-grey-marble-kitchen.png",
-                             "/images/scenes/tundra-grey-marble-wall.png"
+                             "/images/scenes/tundra-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-014",
@@ -2892,12 +2872,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/starlight-grey-marble.png",
+        "slab_image":  "/images/slabs/starlight-grey-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/starlight-grey-marble-kitchen.png",
-                             "/images/scenes/starlight-grey-marble-wall.png"
+                             "/images/scenes/starlight-grey-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-019",
@@ -3396,12 +3375,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/moonlight-beige-turkish-cream.png",
+        "slab_image":  "/images/slabs/moonlight-beige-turkish-cream.jpg",
         "scene_images":  [
-                             "/images/scenes/moonlight-beige-turkish-cream-kitchen.png",
-                             "/images/scenes/moonlight-beige-turkish-cream-wall.png"
+                             "/images/scenes/moonlight-beige-turkish-cream-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-034",
@@ -3684,12 +3662,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/nero-portoro-style-taigu-black-gold.png",
+        "slab_image":  "/images/slabs/nero-portoro-style-taigu-black-gold.jpg",
         "scene_images":  [
-                             "/images/scenes/nero-portoro-style-taigu-black-gold-kitchen.png",
-                             "/images/scenes/nero-portoro-style-taigu-black-gold-wall.png"
+                             "/images/scenes/nero-portoro-style-taigu-black-gold-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-042",
@@ -3720,12 +3697,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/chanel-rose-blush-pink-marble.png",
+        "slab_image":  "/images/slabs/chanel-rose-blush-pink-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/chanel-rose-blush-pink-marble-kitchen.png",
-                             "/images/scenes/chanel-rose-blush-pink-marble-wall.png"
+                             "/images/scenes/chanel-rose-blush-pink-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-043",
@@ -3756,12 +3732,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/rosso-levanto-burgundy-marble.png",
+        "slab_image":  "/images/slabs/rosso-levanto-burgundy-marble.jpg",
         "scene_images":  [
-                             "/images/scenes/rosso-levanto-burgundy-marble-kitchen.png",
-                             "/images/scenes/rosso-levanto-burgundy-marble-wall.png"
+                             "/images/scenes/rosso-levanto-burgundy-marble-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-044",
@@ -4398,12 +4373,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/moca-cream-portuguese-beige-limestone.png",
+        "slab_image":  "/images/slabs/moca-cream-portuguese-beige-limestone.jpg",
         "scene_images":  [
-                             "/images/scenes/moca-cream-portuguese-beige-limestone-wall.png",
-                             "/images/scenes/moca-cream-portuguese-beige-limestone-facade.png"
+                             "/images/scenes/moca-cream-portuguese-beige-limestone-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LS-003",
@@ -4434,12 +4408,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/thyme-california-grey-limestone.png",
+        "slab_image":  "/images/slabs/thyme-california-grey-limestone.jpg",
         "scene_images":  [
-                             "/images/scenes/thyme-california-grey-limestone-wall.png",
-                             "/images/scenes/thyme-california-grey-limestone-facade.png"
+                             "/images/scenes/thyme-california-grey-limestone-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LS-004",
@@ -4470,12 +4443,11 @@
         "bookmatch_available":  false,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/vratza-limestone-bulgarian-beige.png",
+        "slab_image":  "/images/slabs/vratza-limestone-bulgarian-beige.jpg",
         "scene_images":  [
-                             "/images/scenes/vratza-limestone-bulgarian-beige-wall.png",
-                             "/images/scenes/vratza-limestone-bulgarian-beige-facade.png"
+                             "/images/scenes/vratza-limestone-bulgarian-beige-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-LS-005",
@@ -5082,12 +5054,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/sahara-noir-laurent-black-gold.png",
+        "slab_image":  "/images/slabs/sahara-noir-laurent-black-gold.jpg",
         "scene_images":  [
-                             "/images/scenes/sahara-noir-laurent-black-gold-kitchen.png",
-                             "/images/scenes/sahara-noir-laurent-black-gold-wall.png"
+                             "/images/scenes/sahara-noir-laurent-black-gold-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-062",
@@ -5154,12 +5125,11 @@
         "bookmatch_available":  true,
         "backlit_capable":  false,
         "in_stock_verified":  true,
-        "slab_image":  "/images/slabs/verde-alpi-prada-green.png",
+        "slab_image":  "/images/slabs/verde-alpi-prada-green.jpg",
         "scene_images":  [
-                             "/images/scenes/verde-alpi-prada-green-kitchen.png",
-                             "/images/scenes/verde-alpi-prada-green-wall.png"
+                             "/images/scenes/verde-alpi-prada-green-scene.jpg"
                          ],
-        "image_status":  "pending_ai_render"
+        "image_status":  "ready"
     },
     {
         "sku":  "MC-MB-064",
