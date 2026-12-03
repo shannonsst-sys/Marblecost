@@ -331,7 +331,7 @@ function applyFilters() {
   filteredProducts = allProducts.filter(p => {
     if (state.category !== 'All' && p.category !== state.category) return false;
     if (state.color !== 'all' && p.color_group !== state.color) return false;
-    if (state.origin !== 'all' && p.origin !== state.origin) return false;
+    if (state.origin !== 'all' && (p.origin_group || p.origin) !== state.origin) return false;
     if (state.stars !== 'all' && String(p.price_stars) !== state.stars) return false;
     if (state.onlyRendered && p.image_status !== 'ready') return false;
     if (state.onlyBacklit && !p.backlit_capable) return false;
